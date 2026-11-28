@@ -22,9 +22,9 @@
   <link rel="describedby" href="{{ '/llms.txt' | relative_url }}" type="text/plain" />
 
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" href="https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}" />
   {% include analytics.html %}
 </head>
@@ -139,7 +139,7 @@
   </button>
 
   <script src="{{ '/script.js' | relative_url }}" defer></script>
-  <script src="{{ '/assets/blog.js' | relative_url }}" defer></script>
+  {% if page.url == '/blog/' %}<script src="{{ '/assets/blog.js' | relative_url }}" defer></script>{% endif %}
   <script src="{{ '/assets/assistant.js' | relative_url }}" defer></script>
   <script src="{{ '/assets/track.js' | relative_url }}" defer></script>
 </body>

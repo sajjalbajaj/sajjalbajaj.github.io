@@ -7,7 +7,7 @@ schema_type: ProfilePage
 last_modified_at: 2026-10-05
 ---
 <section class="hero" aria-labelledby="hero-name">
-  <div class="hero__text reveal">
+  <div class="hero__text">
     <p class="hero__eyebrow">
       <span class="pulse" aria-hidden="true"></span>
       Odoo implementation &middot; Business analysis &middot; Project delivery
@@ -37,12 +37,12 @@ last_modified_at: 2026-10-05
     </div>
   </div>
 
-  <div class="hero__aside reveal">
+  <div class="hero__aside">
     <div class="avatar">
       <span class="avatar__ring" aria-hidden="true"></span>
       <div class="avatar__frame">
         <picture>
-          <source srcset="{{ '/assets/sajjalbajaj.webp' | relative_url }}" type="image/webp" />
+          <source srcset="{{ '/assets/sajjalbajaj-240.webp' | relative_url }} 240w, {{ '/assets/sajjalbajaj-400.webp' | relative_url }} 400w, {{ '/assets/sajjalbajaj.webp' | relative_url }} 600w" sizes="(max-width: 875px) 198px, (max-width: 1208px) calc(24vw - 12px), 278px" type="image/webp" />
           <img class="avatar__img" src="{{ '/assets/sajjalbajaj.jpg' | relative_url }}" alt="Portrait of Sajjal Bajaj" width="600" height="600" fetchpriority="high" />
         </picture>
         <span class="avatar__monogram" aria-hidden="true" hidden>SB</span>
