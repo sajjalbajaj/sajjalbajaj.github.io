@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{% assign group = site.data.forum_tags | where: 'slug', page.forum_tag | first %}
+<link rel="stylesheet" href="{{ '/assets/forum.css' | relative_url }}">
+<section class="forum-static">
+  <nav aria-label="Breadcrumb"><a href="{{ '/forum/' | relative_url }}">Forum</a> / {{ group.name | escape }}</nav>
+  <h1>{{ page.title | escape }}</h1>
+  <p>Browse practical questions and answers about {{ group.name | escape }}. Open a question to read the discussion or add a reply.</p>
+  {% for discussion in site.data.forum %}
+    {% if group.topics contains discussion.id %}
+      <article class="f-topic">
+        <h2><a href="{{ discussion.url | relative_url }}">{{ discussion.title | escape }}</a></h2>
+        <p>{{ discussion.description | escape }}</p>
+        {% include forum-tags.html tags=discussion.tags %}
+      </article>
+    {% endif %}
+  {% endfor %}
+</section>

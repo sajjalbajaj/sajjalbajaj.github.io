@@ -138,3 +138,15 @@ where available, and keep them distinct from clicks, visits and enquiries. A bef
 must use comparable periods and account for publication dates and reporting delays.
 Google retired FAQ rich results in May 2026. Visible FAQs can still help readers; their markup is not
 a promise of a Google FAQ display or AI visibility.
+
+## Forum tags and search pages
+
+Every question automatically receives 2–4 relevant tags from `assets/forum-tags.js`.
+Replies use the thread's tags. Maintain that shared taxonomy when adding new subject areas.
+Run `node scripts/sync_forum.mjs` before a Jekyll build to refresh public question pages,
+tag archives, unique metadata and QAPage markup. It reads public fields only, keeps
+question URLs stable and removes pages for discussions no longer publicly visible.
+The Pages workflow runs this step on every deployment and on an hourly schedule.
+New questions show tags immediately in the live forum; their static search pages and
+new replies are refreshed on the next successful build. Check with
+`node --test scripts/test_forum_seo.mjs` and `node --check assets/forum.js`.

@@ -1,0 +1,6 @@
+<nav class="f-tags" aria-label="Discussion tags">
+  {% for tag in include.tags %}
+    {% assign tag_url = '/forum/tags/' | append: tag.slug | append: '/' %}
+    <a class="f-tag" href="{{ tag_url | relative_url }}">{{ tag.name | escape }}</a>
+  {% endfor %}
+</nav>

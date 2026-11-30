@@ -1,0 +1,24 @@
+---
+layout: default
+---
+{% assign discussion = site.data.forum | where: 'id', page.forum_id | first %}
+<link rel="stylesheet" href="{{ '/assets/forum.css' | relative_url }}">
+<article class="forum-static" id="f-static">
+  <nav aria-label="Breadcrumb"><a href="{{ '/forum/' | relative_url }}">Forum</a> / Question</nav>
+  <h1>{{ page.title | escape }}</h1>
+  {% include forum-tags.html tags=discussion.tags %}
+  <p>{{ discussion.context | escape }}</p>
+  {% for post in discussion.posts %}
+    <section class="f-post" id="post-{{ post.id | escape }}">
+      <div class="f-meta"><strong>{{ post.display | escape }}</strong><time datetime="{{ post.created_iso }}">{{ post.created_display | escape }}</time></div>
+      <div class="f-post-body">{{ post.body | escape | newline_to_br }}</div>
+      {% assign source_start = post.source | slice: 0, 8 %}
+      {% if source_start == 'https://' %}<p><a href="{{ post.source | escape }}" rel="noopener">Read the source</a></p>{% endif %}
+    </section>
+  {% endfor %}
+  <p>Use the discussion controls below to reply or ask Sajjal a question.</p>
+</article>
+<section class="forum-app" data-site="sajjal" data-api="{{ site.forum_api | escape }}" data-topic-id="{{ page.forum_id | escape }}" data-topic-title="{{ page.title | escape }}" data-index-url="{{ '/forum/' | relative_url }}"></section>
+<script id="forum-page-index" type="application/json">{{ site.data.forum_index | jsonify | replace: '<', '\u003c' }}</script>
+<script src="{{ '/assets/forum-tags.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/forum.js' | relative_url }}" defer></script>

@@ -1,14 +1,13 @@
 name: Build and deploy site
 
-# Builds on every push, and once daily so date-scheduled posts publish on their day.
+# Builds on every push and hourly to refresh forum SEO pages and scheduled posts.
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
   schedule:
-    # 05:00 UTC = 10:30 IST daily. Publishes all posts dated that day (future: false).
-    - cron: "0 5 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -41,6 +40,10 @@ jobs:
         if: github.event_name != 'pull_request'
         id: pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - name: Refresh forum question pages and tags
+        run: node scripts/sync_forum.mjs
+      - name: Check forum SEO generation
+        run: node --test scripts/test_forum_seo.mjs
       - name: Build with Jekyll
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:

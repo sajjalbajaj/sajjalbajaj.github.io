@@ -3,8 +3,28 @@ layout: default
 permalink: /forum/
 title: Odoo Forum
 description: Ask an Odoo question, share an issue, and discuss practical solutions with Sajjal Bajaj and the community.
+schema_type: CollectionPage
 ---
 <link rel="stylesheet" href="{{ '/assets/forum.css' | relative_url }}">
-<section class="forum-app" data-site="sajjal" data-api="{{ site.forum_api | default: '' | escape }}"></section>
+<section class="forum-static" id="f-static">
+  <h1>Odoo questions and answers</h1>
+  <p>Ask Sajjal and the community about practical ERP workflows. Browse by topic or open a discussion.</p>
+  <nav class="f-tags" aria-label="Browse forum tags">
+    {% for tag in site.data.forum_tags %}
+      {% assign tag_url = '/forum/tags/' | append: tag.slug | append: '/' %}
+      <a class="f-tag" href="{{ tag_url | relative_url }}">{{ tag.name | escape }}</a>
+    {% endfor %}
+  </nav>
+  {% for discussion in site.data.forum %}
+    <article class="f-topic">
+      <h2><a href="{{ discussion.url | relative_url }}">{{ discussion.title | escape }}</a></h2>
+      <p>{{ discussion.description | escape }}</p>
+      {% include forum-tags.html tags=discussion.tags %}
+    </article>
+  {% endfor %}
+</section>
+<section class="forum-app" data-site="sajjal" data-api="{{ site.forum_api | default: '' | escape }}" data-index-url="{{ '/forum/' | relative_url }}"></section>
 <noscript>Enable JavaScript to participate in discussions.</noscript>
+<script id="forum-page-index" type="application/json">{{ site.data.forum_index | jsonify | replace: '<', '\u003c' }}</script>
+<script src="{{ '/assets/forum-tags.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/forum.js' | relative_url }}" defer></script>
