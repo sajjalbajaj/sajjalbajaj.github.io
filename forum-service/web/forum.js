@@ -97,6 +97,9 @@
   }
   function showList() {
     current = null;
+    document.title = `${site === 'sajjal' ? 'Odoo Forum' : 'Technical Discussions'} | ${ownerName}`;
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.href = new URL(indexUrl, location.origin).href;
     const needle = $('#f-search').value.trim().toLowerCase();
     const filter = $('#f-filter').value;
     const selectedTag = $('#f-tag-filter').value;
@@ -120,6 +123,7 @@
   async function openTopic(id, replyId) {
     current = await api(`/topics/${encodeURIComponent(id)}`);
     const topic = current.topic;
+    root.querySelector('.f-heading h1').textContent = topic.title;
     $('#f-content').innerHTML = `<a class="f-link" id="f-back" href="${escape(indexUrl)}">All discussions</a><div class="f-meta"><span class="f-status">${escape(topic.state)}</span><time>${escape(date(topic.created))}</time></div><h2>${escape(topic.title)}</h2><p class="f-context">${escape(topic.context)}</p>${tagLinks(topic)}<div class="f-settings"><label for="f-thread-sub">Email notifications</label><select id="f-thread-sub"><option value="all">All questions and answers</option><option value="direct">Direct replies only</option><option value="none">No emails</option></select><button class="f-link" id="f-save-sub">Save preference</button></div>${topic.accepted ? '<p class="f-notice">An accepted answer is marked below. <button class="f-link" data-jump="'+escape(topic.accepted)+'">Go to answer</button></p>' : ''}<div id="f-posts"></div>${current.can_resolve ? '<button class="f-link" id="f-reopen">Reopen discussion</button>' : ''}`;
     $('#f-thread-sub').value = current.subscription;
     if (!['all','direct','none'].includes(current.subscription)) $('#f-thread-sub').value = 'all';
@@ -286,6 +290,11 @@
       } else {
         Object.assign(body,{title:$('#f-title').value,context:$('#f-context').value});
         result = await post('/topics',body);
+        if (root.dataset.topicId) {
+          localStorage.removeItem(`${storageKey}-draft`);
+          location.assign(publicLink(result.id,result.post));
+          return;
+        }
         history.pushState({},'',publicLink(result.id,result.post));
         await openTopic(result.id,result.post);
       }
