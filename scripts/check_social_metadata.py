@@ -36,7 +36,6 @@ def check(site):
     for page in site.rglob('*.html'):
         metadata = Metadata()
         metadata.feed(page.read_text())
-        assert not any(node.get('@type') == 'QAPage' for node in metadata.nodes), f'{page}: unexpected QAPage'
         blog = [node for node in metadata.nodes if node.get('@type') == 'BlogPosting']
         if blog:
             posts += 1
@@ -57,8 +56,15 @@ def check(site):
                 assert struct.unpack('>II', header[16:24]) == (1200, 630), f'{page}: wrong card size'
         if page.relative_to(site).as_posix().startswith('forum/questions/'):
             forums += 1
-            articles = [node for node in metadata.nodes if node.get('@type') == 'Article']
-            assert len(articles) == 1 and 'author' not in articles[0], f'{page}: anonymous Article attribution'
+            discussions = [node for node in metadata.nodes if node.get('@type') in ('QAPage', 'WebPage')]
+            assert len(discussions) == 1, f'{page}: missing discussion page schema'
+            if discussions[0]['@type'] == 'QAPage':
+                question = discussions[0]['mainEntity']
+                answers = question.get('suggestedAnswer', []) + ([question['acceptedAnswer']] if 'acceptedAnswer' in question else [])
+                assert question['@type'] == 'Question' and len(answers) > 0, f'{page}: empty QAPage'
+                assert question['answerCount'] == len(answers), f'{page}: inaccurate answer count'
+                for author in [question.get('author', {})] + [answer.get('author', {}) for answer in answers]:
+                    assert author.get('name', '').lower() not in ('question author', 'guest', 'anonymous'), f'{page}: invented author name'
             assert 'article:author' not in metadata.meta, f'{page}: misleading author metadata'
     assert posts, 'No rendered blog posts found'
     print(f'Checked sharing metadata on {posts} posts and schema on {forums} forum pages.')

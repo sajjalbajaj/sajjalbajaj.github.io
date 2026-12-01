@@ -5,6 +5,7 @@ import path from 'node:path';
 import tags from '../assets/forum-tags.js';
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const origin = 'https://www.sajjalbajaj.in';
 const api = 'https://gyhwaesybhbwqmcylzxz.supabase.co/functions/v1/forum/api/sajjal';
 const json = value => JSON.stringify(value).replace(/</g, '\\u003c').replace(/>/g, '\\u003e').replace(/&/g, '\\u0026');
 const iso = seconds => new Date(seconds * 1000).toISOString();
@@ -44,10 +45,25 @@ export async function syncForum(fixture, root = projectRoot) {
       if (!question) throw Error('A public topic must have a visible root question');
       const url = previous[id]?.url || `/forum/questions/${id}/`;
       const classification = tags.classify({title,context});
+      const answers = posts.filter(post => post.parent && (post.display !== question.display || ['owner','guide'].includes(post.kind)));
+      const publicAuthor = display => display && !/^(Question author|Guest|Anonymous)$/i.test(display.trim())
+        ? {'@type':'Person',name:display} : null;
+      const entity = {'@type':'Question','@id':origin + url + '#question',name:title,
+        text:question.body,dateCreated:iso(question.created),answerCount:answers.length,
+        keywords:classification.map(tag => tag.name).join(', ')};
+      if (publicAuthor(question.display)) entity.author = publicAuthor(question.display);
+      const schemaAnswer = post => ({'@type':'Answer',text:post.body,dateCreated:iso(post.created),
+        url:origin + url + '#post-' + post.id,
+        ...(publicAuthor(post.display) ? {author:publicAuthor(post.display)} : {})});
+      const approved = answers.find(post => post.id === accepted);
+      if (approved) entity.acceptedAnswer = schemaAnswer(approved);
+      const suggested = answers.filter(post => post.id !== accepted);
+      if (suggested.length) entity.suggestedAnswer = suggested.map(schemaAnswer);
       records.push({id,title,context,state,accepted,created,url,tags:classification,posts,
         created_iso:iso(created),
         description:question.body.replace(/\s+/g,' ').slice(0,155),
-        modified:iso(Math.max(created,...posts.map(post => post.created)))});
+        modified:iso(Math.max(created,...posts.map(post => post.created))),
+        schema:answers.length ? entity : null});
     }
   }
   await Promise.all(Array.from({length:4},readTopics));
@@ -66,8 +82,9 @@ export async function syncForum(fixture, root = projectRoot) {
     await mkdir(directory, {recursive:true});
     await writeFile(path.join(directory,'index.html'),frontmatter({layout:'forum-question',title:record.title,
       description:record.description,permalink:record.url,forum_id:record.id,tags:record.tags.map(tag => tag.name),
-      // Use an ordinary Article without inventing a named author for anonymous questions.
-      schema_type:'Article',date:record.created_iso,last_modified_at:record.modified}));
+      // Only answered discussions qualify. Never invent a public identity or acceptance.
+      schema_type:record.schema ? 'QAPage' : 'WebPage',date:record.created_iso,
+      last_modified_at:record.modified,qa_entity:record.schema}));
     for (const tag of record.tags) {
       if (!groups.has(tag.slug)) groups.set(tag.slug, {name:tag.name,slug:tag.slug,topics:[]});
       groups.get(tag.slug).topics.push(record.id);

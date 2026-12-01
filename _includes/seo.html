@@ -156,6 +156,9 @@
       "name": {{ page.title | default: seo_title | jsonify }},
       "description": {{ seo_desc | jsonify }},
       "isPartOf": { "@id": "{{ website_id }}" },
+      {%- if page.qa_entity %}
+      "mainEntity": {{ page.qa_entity | jsonify | replace: '<', '\u003c' }},
+      {%- endif %}
       {%- if page.schema_type == 'ProfilePage' %}
       "mainEntity": { "@id": "{{ person_id }}" },
       {%- endif %}
