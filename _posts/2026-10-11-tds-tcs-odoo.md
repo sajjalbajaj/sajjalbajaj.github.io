@@ -4,7 +4,8 @@ title: "TDS and TCS in Odoo 19: Setup and Everyday Use"
 date: 2026-10-11 08:00:00 +0530
 tags: [Odoo, Odoo 19, India, Taxes, Accounting, Finance, Compliance, Setup]
 hub: accounting
-description: "Set up TDS and TCS in Odoo 19: enable them with your TAN, map accounts to sections, record TDS on bills and payments, and add TCS to invoices."
+seo_title: "Odoo 19 India TDS and TCS: Set Up Bills and Invoices"
+description: "Configure TDS and TCS in Odoo 19 India, map sections to accounts and record deductions on bills or payments. Follow the setup and review tax settings."
 faqs:
   - q: "Where do I record TDS on a vendor bill in Odoo 19?"
     a: "Post the bill, then click the TDS Entry button at the top of the form. Choose the TDS Section, check the Base Amount and click Apply TDS. Odoo posts a TDS entry and reduces the amount due on the bill."

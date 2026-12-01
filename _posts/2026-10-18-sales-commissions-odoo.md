@@ -4,7 +4,8 @@ title: "How to Set Up Sales Commissions in Odoo 19: Plans and Targets"
 date: 2026-10-18 10:00:00 +0530
 tags: [Odoo, Odoo 19, Sales, Sales Management, Setup, Payroll, Finance, Business Automation]
 hub: sales
-description: "Set up sales commissions in Odoo 19: enable Commissions, build target or achievement plans, pick what counts, assign salespeople and pay the results."
+seo_title: "Odoo 19 Sales Commissions: Set Plans and Targets"
+description: "Build Odoo 19 commission plans with targets, achievements and salesperson assignments. Compare invoiced sales and cash collection before setting payouts."
 faqs:
   - q: "Is the Commissions feature in Odoo Community?"
     a: "No. The Commissions module isn't part of Odoo's Community source code and Community's Sales settings have no Commissions option, so you need Odoo Enterprise. In Community, commissions are usually worked out from sales or invoice reports, or built as a custom module."

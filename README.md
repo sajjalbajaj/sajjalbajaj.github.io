@@ -33,6 +33,9 @@ GitHub Pages builds the site itself; local preview is optional. With Ruby 3.3 an
 
 ```
 bundle install
+python3 -m venv /tmp/mypage-social
+/tmp/mypage-social/bin/python -m pip install -r scripts/social-card-requirements.txt
+/tmp/mypage-social/bin/python scripts/generate_social_cards.py
 JEKYLL_ENV=production bundle exec jekyll build   # output in _site/
 bundle exec jekyll serve                         # http://localhost:4000
 ```
@@ -101,6 +104,10 @@ An article needs a useful, original contribution as well as correct formatting a
 
 1. Create `_posts/YYYY-MM-DD-title-with-dashes.md`. Set the publication date and time,
    description, eight relevant existing tags, subject hub and two or three useful FAQs.
+   Use a specific promise in `seo_title` under 60 characters and a unique description
+   of 140 to 155 characters. These are editorial targets, not Google's display limits.
+   Include a version or country only when the article supports it. Avoid the
+   `Short answer:` label in metadata and do not promise a step count the article lacks.
 2. Open with `**Short answer:**` and answer the title directly. Explain version and
    edition limits, use natural question headings where useful, and include practical
    examples. Use British spelling and avoid em and en dashes.
@@ -112,6 +119,19 @@ An article needs a useful, original contribution as well as correct formatting a
    validates structure; source accuracy and usefulness require editorial review.
 5. Review the diff and commit only the intended files. Push when publication is authorised.
    Scheduled posts appear after a successful build that includes their publication time.
+
+Every build generates a distinct 1200 by 630 PNG sharing card for each post, including
+scheduled posts, and selects `summary_large_image`. Generated images and their lookup
+file are ignored by Git. Custom raster `image` values remain supported. Use
+`social_image` and `social_image_alt` for a sharing-only override. SVG article images
+use the generated PNG in sharing metadata. The Inter font and its OFL licence are in
+`scripts/fonts`; they are used at build time and do not add a web font request.
+
+For a CTR experiment, save the complete Search Console date window and page-level
+clicks, impressions, CTR and average position privately before editing. Keep active
+experiments separate. Compare complete 28-day windows after deployment and recrawl,
+including query, device and country changes. Reindex only after the changed page is
+live. Sharing images and snippet edits can be evaluated, but do not guarantee more clicks.
 
 The content quality workflow checks all articles and applies the stricter standard to
 new files. It reports separately from deployment. Use `ruby scripts/check_content.rb --json`

@@ -4,7 +4,8 @@ title: "Backorders in Odoo 19: Partial Deliveries and Receipts"
 date: 2026-10-13 08:00:00 +0530
 tags: [Odoo, Odoo 19, Setup, Inventory, Inventory Management, Warehouse Management, Logistics, Distribution]
 hub: inventory
-description: "Understand Odoo 19 backorder choices, partial delivery and receipt quantities, cancellation consequences and invoice checks, with a review worksheet."
+seo_title: "Odoo 19 Backorders: Fix Partial Delivery Quantities"
+description: "Resolve partial deliveries in Odoo 19 with backorder settings, quantity examples, invoice checks and a review worksheet. Check what remains to ship."
 last_modified_at: 2026-11-27
 faqs:
   - q: "What does No Backorder cancel?"

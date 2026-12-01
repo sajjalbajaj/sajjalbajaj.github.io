@@ -24,9 +24,10 @@ test('public pages preserve URLs, escape scripts, and omit private or hidden fie
   const fixture={topics:[{id:'test-id'}],details:{'test-id':{topic:{id:'test-id',title:'Stock question',context:'Inventory',created:1000,state:'Answered',accepted:null,person:'private-identity'},posts:[question,answer,{...answer,id:'hidden',hidden:true}]}}};
   try {
     const [first]=await syncForum(fixture,directory);
-    assert.equal(first.schema.answerCount,1);
-    assert(!first.schema.acceptedAnswer);
-    assert.equal(first.schema.suggestedAnswer[0].author.name,'Sajjal Bajaj');
+    const page=await readFile(path.join(directory,first.url,'index.html'),'utf8');
+    assert(page.includes('schema_type: "Article"'));
+    assert(page.includes('date: "1970-01-01T00:16:40.000Z"'));
+    assert(!/QAPage|qa_entity|Question author|author:/.test(page));
     const data=await readFile(path.join(directory,'_data/forum.json'),'utf8');
     assert(!data.includes('private@example.invalid') && !data.includes('private-identity'));
     assert(!data.includes('<script>') && !data.includes('"hidden"'));
@@ -34,8 +35,13 @@ test('public pages preserve URLs, escape scripts, and omit private or hidden fie
     fixture.details['test-id'].topic.accepted='a';
     const [updated]=await syncForum(fixture,directory);
     assert.equal(updated.url,first.url);
-    assert(updated.schema.acceptedAnswer);
-    assert(!updated.schema.suggestedAnswer);
+    assert.equal(updated.accepted,'a');
+    assert.equal(updated.posts.filter(post=>post.parent).length,1);
+    fixture.details['test-id'].posts=[question];
+    const [unanswered]=await syncForum(fixture,directory);
+    const unansweredPage=await readFile(path.join(directory,unanswered.url,'index.html'),'utf8');
+    assert(unansweredPage.includes('schema_type: "Article"'));
+    assert(!unansweredPage.includes('QAPage'));
     await syncForum({topics:[],details:{}},directory);
     await assert.rejects(readFile(path.join(directory,first.url,'index.html')));
   } finally { await rm(directory,{recursive:true,force:true}); }

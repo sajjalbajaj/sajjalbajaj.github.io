@@ -4,7 +4,8 @@ title: "How to Set Up Quotation Templates in Odoo 19 (Step by Step)"
 date: 2026-10-15 10:00:00 +0530
 tags: [Odoo, Odoo 19, Setup, Sales, Sales Management, Customer Management, Business Automation, How To]
 hub: sales
-description: "Set up quotation templates in Odoo 19 step by step: lines, optional products, validity, online signature and payment, terms, PDF headers and a default."
+seo_title: "Odoo 19 Quotation Templates: Reuse Lines and Terms"
+description: "Create Odoo 19 quotation templates with reusable lines, optional products, terms and online confirmation. Follow setup and check how prices are applied."
 faqs:
   - q: "Do Odoo quotation templates store prices?"
     a: "No. Template lines hold products, quantities and descriptions only. Prices come from the pricelist on the quotation when you choose the template, so one template works for every customer and pricelist."

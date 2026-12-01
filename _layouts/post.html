@@ -20,7 +20,7 @@ layout: default
   </p>
 
   <div class="prose">
-    {{ content }}
+    {{ content | replace: '<strong>Short answer:</strong>', '<span data-nosnippet><strong>Short answer:</strong></span>' }}
   </div>
 
   {% if page.faqs %}

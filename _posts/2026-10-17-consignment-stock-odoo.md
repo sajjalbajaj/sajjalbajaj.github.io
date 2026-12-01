@@ -4,7 +4,8 @@ title: "Consignment Stock in Odoo: Vendor-Owned and Customer-Held Stock"
 date: 2026-10-17 10:00:00 +0530
 tags: [Odoo, Odoo 19, Setup, Inventory, Inventory Management, Stock Control, Supply Chain, Distribution]
 hub: inventory
-description: "Set up consignment stock in Odoo 19: receive vendor-owned stock with an owner, sell it, bill the vendor, and track your own stock held at customer sites."
+seo_title: "Odoo 19 Consignment Stock: Track Ownership and Billing"
+description: "Receive vendor consignment stock in Odoo 19, track ownership and plan vendor settlement. See how customer held stock and returns affect your records."
 faqs:
   - q: "Does consignment stock appear in Odoo's inventory valuation?"
     a: "No. Stock whose owner is a partner other than your own company is left out of valuation, so receiving and selling it posts no stock valuation entries. It still counts in on-hand quantities, the Locations report and Moves History."

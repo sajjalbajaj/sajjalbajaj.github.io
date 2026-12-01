@@ -46,3 +46,6 @@ __pycache__/
 CLAUDE.md
 PROJECT_MEMORY.md
 docs/ai/
+# Generated before Jekyll builds, never hand-edited.
+/assets/social/
+/_data/social_images.json

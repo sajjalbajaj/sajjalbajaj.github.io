@@ -6,7 +6,8 @@
   Front matter it understands (all optional):
     seo_title       full <title> override (otherwise "Title | Sajjal Bajaj")
     description     meta description (keep under ~160 characters)
-    image / image_alt   social image (defaults to the site portrait)
+    image / image_alt   custom image (posts otherwise get a generated sharing card)
+    social_image / social_image_alt   explicit sharing image override
     robots          e.g. "noindex, follow"
     schema_type     WebPage | CollectionPage | ProfilePage | Article (posts default to BlogPosting)
     last_modified_at  truthful "updated" date, used for dateModified and the sitemap
@@ -21,18 +22,28 @@
   {%- assign seo_title = page.seo_title -%}
 {%- elsif page.title and page.title contains site.title -%}
   {%- assign seo_title = page.title -%}
-{%- elsif page.title and page.title.size > 55 -%}
-  {%- assign seo_title = page.title -%}
 {%- elsif page.title -%}
-  {%- assign seo_title = page.title | append: ' | ' | append: site.title -%}
+  {%- assign branded_title = page.title | append: ' | ' | append: site.title -%}
+  {%- if branded_title.size > 60 -%}
+    {%- assign seo_title = page.title -%}
+  {%- else -%}
+    {%- assign seo_title = branded_title -%}
+  {%- endif -%}
 {%- else -%}
   {%- assign seo_title = site.title | append: ' | ' | append: site.tagline -%}
 {%- endif -%}
 
 {%- assign seo_desc = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | strip -%}
 {%- assign seo_desc = seo_desc | truncate: 200 -%}
-{%- assign seo_image = page.image | default: site.image | absolute_url -%}
-{%- assign seo_image_alt = page.image_alt | default: 'Portrait of Sajjal Bajaj' -%}
+{%- assign social_card = site.data.social_images[page.path] -%}
+{%- assign seo_image_path = page.social_image | default: page.image | default: social_card.image | default: site.image -%}
+{%- assign seo_image_alt = page.social_image_alt | default: page.image_alt | default: social_card.alt | default: 'Portrait of Sajjal Bajaj' -%}
+{%- comment -%} Share crawlers need raster images; retain SVGs in article content. {%- endcomment -%}
+{%- if page.image contains '.svg' and page.social_image == nil and social_card -%}
+  {%- assign seo_image_path = social_card.image -%}
+  {%- assign seo_image_alt = social_card.alt -%}
+{%- endif -%}
+{%- assign seo_image = seo_image_path | absolute_url -%}
 {%- assign is_article = false -%}
 {%- if page.collection == 'posts' or page.layout == 'case-study' or page.schema_type == 'Article' -%}{%- assign is_article = true -%}{%- endif -%}
 {%- assign modified = page.last_modified_at | default: page.date -%}
@@ -45,20 +56,28 @@
 <meta property="og:site_name" content="{{ site.title }}" />
 <meta property="og:locale" content="en_IN" />
 <meta property="og:type" content="{% if is_article %}article{% else %}website{% endif %}" />
-<meta property="og:title" content="{{ page.title | default: seo_title | escape }}" />
+<meta property="og:title" content="{{ page.social_title | default: page.seo_title | default: page.title | default: seo_title | escape }}" />
 <meta property="og:description" content="{{ seo_desc | escape }}" />
 <meta property="og:url" content="{{ canonical }}" />
 <meta property="og:image" content="{{ seo_image }}" />
 <meta property="og:image:alt" content="{{ seo_image_alt | escape }}" />
+{%- if social_card and seo_image_path == social_card.image %}
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+{%- endif %}
 {%- if is_article and page.date %}
 <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}" />
 <meta property="article:modified_time" content="{{ modified | date_to_xmlschema }}" />
+{%- unless page.layout == 'forum-question' %}
 <meta property="article:author" content="{{ site_url }}/" />
+{%- endunless %}
 {%- endif %}
-<meta name="twitter:card" content="{% if page.image %}summary_large_image{% else %}summary{% endif %}" />
-<meta name="twitter:title" content="{{ page.title | default: seo_title | escape }}" />
+<meta name="twitter:card" content="{% if page.social_image or page.image or social_card %}summary_large_image{% else %}summary{% endif %}" />
+<meta name="twitter:title" content="{{ page.social_title | default: page.seo_title | default: page.title | default: seo_title | escape }}" />
 <meta name="twitter:description" content="{{ seo_desc | escape }}" />
 <meta name="twitter:image" content="{{ seo_image }}" />
+<meta name="twitter:image:alt" content="{{ seo_image_alt | escape }}" />
 
 {%- comment -%} JSON-LD: one graph per page. The Person and WebSite nodes are identical on every page. {%- endcomment -%}
 {%- capture person_node -%}
@@ -104,7 +123,9 @@
       {%- elsif page.last_modified_at %}
       "dateModified": "{{ page.last_modified_at | date_to_xmlschema }}",
       {%- endif %}
+      {%- unless page.layout == 'forum-question' %}
       "author": { "@id": "{{ person_id }}" },
+      {%- endunless %}
       "publisher": { "@id": "{{ person_id }}" },
       "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ canonical }}" },
       "isPartOf": { "@id": "{{ website_id }}" },
@@ -135,9 +156,6 @@
       "name": {{ page.title | default: seo_title | jsonify }},
       "description": {{ seo_desc | jsonify }},
       "isPartOf": { "@id": "{{ website_id }}" },
-      {%- if page.qa_entity %}
-      "mainEntity": {{ page.qa_entity | jsonify | replace: '<', '\u003c' }},
-      {%- endif %}
       {%- if page.schema_type == 'ProfilePage' %}
       "mainEntity": { "@id": "{{ person_id }}" },
       {%- endif %}

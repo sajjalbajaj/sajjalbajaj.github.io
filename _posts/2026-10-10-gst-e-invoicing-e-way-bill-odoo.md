@@ -4,7 +4,8 @@ title: "GST E-Invoicing and E-Way Bills in Odoo 19: Setup and Daily Use"
 date: 2026-10-10 09:00:00 +0530
 tags: [Odoo, Odoo 19, India, GST, Invoicing, Compliance, Logistics, Setup]
 hub: accounting
-description: "Set up Odoo 19 GST e-invoicing and e-way bills, verify portal results, and diagnose credential errors, duplicate IRNs and cancellation mismatches."
+seo_title: "Odoo 19 India GST: Fix E-Invoice and E-Way Bill Errors"
+description: "Configure Odoo 19 India GST portals, check IRNs and e-way bills, and investigate timeouts or cancellation mismatches. Follow the verification steps."
 last_modified_at: 2026-11-27
 faqs:
   - q: "Does a timeout mean the e-invoice was not registered?"

@@ -4,7 +4,8 @@ title: "How to Use the Master Production Schedule (MPS) in Odoo 19"
 date: 2026-10-16 08:00:00 +0530
 tags: [Odoo, Odoo 19, Setup, Manufacturing, MRP, Production Planning, Procurement, Supply Chain]
 hub: manufacturing
-description: "Use the Master Production Schedule in Odoo 19: periods, forecast demand, safety stock, ordering from the plan, and why to drop reordering rules."
+seo_title: "Odoo 19 MPS: Plan Production Without Duplicate Supply"
+description: "Set up Odoo 19 MPS demand, safety stock and replenishment triggers. Use the monthly planning example to avoid overlapping supply from reordering rules."
 faqs:
   - q: "Is the Master Production Schedule available in Odoo Community?"
     a: "No. The MPS is an Enterprise feature. In Community the Master Production Schedule option in Manufacturing settings only appears as an upgrade, so planning relies on reordering rules and replenish on order instead."

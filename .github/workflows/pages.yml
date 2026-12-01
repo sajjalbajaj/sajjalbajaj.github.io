@@ -44,12 +44,20 @@ jobs:
         run: node scripts/sync_forum.mjs
       - name: Check forum SEO generation
         run: node --test scripts/test_forum_seo.mjs
+      - name: Prepare blog sharing images
+        run: |
+          python3 -m venv "$RUNNER_TEMP/mypage-social"
+          "$RUNNER_TEMP/mypage-social/bin/python" -m pip install --disable-pip-version-check -r scripts/social-card-requirements.txt
+          "$RUNNER_TEMP/mypage-social/bin/python" -m unittest discover -s scripts -p 'social_cards_test.py'
+          "$RUNNER_TEMP/mypage-social/bin/python" scripts/generate_social_cards.py
       - name: Build with Jekyll
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
       - name: Check generated publication safety
         run: python3 scripts/check_publish.py --site _site
+      - name: Check rendered sharing metadata and forum schema
+        run: python3 scripts/check_social_metadata.py --site _site
       - name: Upload artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3

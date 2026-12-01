@@ -4,7 +4,8 @@ title: "Sales Returns in Odoo: Return Stock and Credit Note Together"
 date: 2026-10-13 09:00:00 +0530
 tags: [Odoo, Odoo 19, Setup, Sales, Invoicing, Inventory Management, Customer Management, After Sales]
 hub: sales
-description: "Handle sales returns in Odoo 19 step by step: return the delivery, send goods to stock or inspection, and issue the credit note so stock and books agree."
+seo_title: "Odoo 19 Sales Returns: Match Stock and Credit Notes"
+description: "Process Odoo 19 sales returns, route goods for inspection and issue the matching credit note. Follow the worked example to avoid crediting customers twice."
 faqs:
   - q: "Does validating a return in Odoo create the credit note automatically?"
     a: "No. Validating the return only lowers the Delivered quantity on the sales order. You still create the credit note, either with the Credit Note button on the invoice or, for products invoiced on delivered quantities, with Create Invoice on the order, which turns the negative quantity into a credit note."
