@@ -2,6 +2,9 @@
 (() => {
   'use strict';
   const taxonomy = [
+    ['odoo-sh', 'Odoo.sh', 'odoo\\.sh'],
+    ['licensing', 'Licensing', 'licen[cs]e|subscription'],
+    ['deployment', 'Deployment', 'staging|rollback|go-live|production issue|odoo\\.sh deployment'],
     ['crm', 'CRM', '\\bcrm\\b|leads?|opportunit|prospects?|enquir'],
     ['sales', 'Sales', '\\bsales?\\b|quotations?|discount|customer order'],
     ['inventory', 'Inventory', 'inventory|warehous|\\bstock\\b|barcodes?|dispatch|deliver|returns?'],
@@ -26,9 +29,21 @@
   function classify(topic, site = 'sajjal') {
     const title = String(topic.title || '').toLowerCase();
     const context = String(topic.context || '').toLowerCase();
-    const matches = taxonomy.map((tag, order) => ({...tag, order,
-      score: (new RegExp(tag.pattern, 'i').test(context) ? 3 : 0) +
-             (new RegExp(tag.pattern, 'i').test(title) ? 2 : 0)}))
+    const deployment = /staging|rollback|odoo\.sh|production issue/.test(title + ' ' + context);
+    const matches = taxonomy.map((tag, order) => {
+      let scope = context;
+      let subject = title;
+      // Delivery projects and software production environments are not stock/manufacturing topics.
+      if (tag.slug === 'inventory') scope = scope.replace(/project delivery/g, 'project');
+      if (tag.slug === 'manufacturing' && deployment) {
+        scope = scope.replace(/production/g, 'environment');
+        subject = subject.replace(/production/g, 'environment');
+      }
+      if (tag.slug === 'invoicing' && /licen[cs]e|subscription/.test(title)) subject = subject.replace(/invoice/g, 'document');
+      return {...tag, order,
+        score: (new RegExp(tag.pattern, 'i').test(scope) ? 3 : 0) +
+               (new RegExp(tag.pattern, 'i').test(subject) ? 2 : 0)};
+    })
       .filter(tag => tag.score > 0).sort((a,b) => b.score - a.score || a.order - b.order);
     const selected = matches.slice(0, site === 'sajjal' ? 3 : 4).map(({slug,name}) => ({slug,name}));
     if (site === 'sajjal') selected.unshift({slug:'odoo', name:'Odoo'});

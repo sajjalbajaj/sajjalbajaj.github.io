@@ -1,0 +1,12 @@
+---
+layout: "forum-question"
+title: "What access should an integration account have in the ERP?"
+description: "A connector currently uses a highly privileged account. How can we assess the access it actually needs?"
+permalink: "/forum/questions/editorial-20261202-21/"
+forum_id: "editorial-20261202-21"
+tags: ["Odoo","Integrations","Access Rights"]
+schema_type: "QAPage"
+date: "2026-12-02T05:35:12.000Z"
+last_modified_at: "2026-12-02T05:49:31.000Z"
+qa_entity: {"@type":"Question","@id":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-21/#question","name":"What access should an integration account have in the ERP?","text":"A connector currently uses a highly privileged account. How can we assess the access it actually needs?","dateCreated":"2026-12-02T05:35:12.000Z","answerCount":1,"keywords":"Odoo, Integrations, Access Rights","suggestedAnswer":[{"@type":"Answer","text":"List the operations the connector performs and the records it must read or change. Create a dedicated service identity with permissions matching that scope, then test normal transactions and expected failures in a safe environment. Review company boundaries, exports and indirect access through related records. Store credentials securely and define rotation, monitoring and ownership. Avoid using a person's everyday login as the long-term integration identity. Record any permission that cannot be reduced yet, with a reason and a review owner, so exceptions do not become invisible.","dateCreated":"2026-12-02T05:49:31.000Z","url":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-21/#post-editorial-20261202-21-answer","author":{"@type":"Person","name":"Sajjal Bajaj"}}]}
+---

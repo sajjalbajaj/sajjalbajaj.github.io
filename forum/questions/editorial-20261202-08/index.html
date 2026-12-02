@@ -1,0 +1,12 @@
+---
+layout: "forum-question"
+title: "How should we test a product-status change between Odoo and an online store?"
+description: "We want a field change in the ERP to update a product's publication status in the store. How can we confirm the mapping is correct?"
+permalink: "/forum/questions/editorial-20261202-08/"
+forum_id: "editorial-20261202-08"
+tags: ["Odoo","Integrations"]
+schema_type: "QAPage"
+date: "2026-12-01T08:10:47.000Z"
+last_modified_at: "2026-12-01T08:34:53.000Z"
+qa_entity: {"@type":"Question","@id":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-08/#question","name":"How should we test a product-status change between Odoo and an online store?","text":"We want a field change in the ERP to update a product's publication status in the store. How can we confirm the mapping is correct?","dateCreated":"2026-12-01T08:10:47.000Z","answerCount":1,"keywords":"Odoo, Integrations","suggestedAnswer":[{"@type":"Answer","text":"Write down the intended meaning of each field and the direction of synchronisation. A sales-eligibility flag, an archive action and a storefront publication status may represent different business decisions. Test one controlled product through activation and deactivation, then inspect the store record and connector log. Include a retry and a conflicting store-side edit. Confirm whether the mapping is standard connector behaviour or a custom rule. Agree the expected handling of variants and sales channels before extending the change to the full catalogue.","dateCreated":"2026-12-01T08:34:53.000Z","url":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-08/#post-editorial-20261202-08-answer","author":{"@type":"Person","name":"Sajjal Bajaj"}}]}
+---

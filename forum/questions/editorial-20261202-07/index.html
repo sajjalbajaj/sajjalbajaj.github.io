@@ -1,0 +1,12 @@
+---
+layout: "forum-question"
+title: "Why might an online-store connector import only some of our products?"
+description: "The ERP has fewer products than the online store. What should we compare before rerunning a full import?"
+permalink: "/forum/questions/editorial-20261202-07/"
+forum_id: "editorial-20261202-07"
+tags: ["Odoo","Integrations","Data Migration"]
+schema_type: "QAPage"
+date: "2026-12-01T07:33:46.000Z"
+last_modified_at: "2026-12-01T07:46:27.000Z"
+qa_entity: {"@type":"Question","@id":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-07/#question","name":"Why might an online-store connector import only some of our products?","text":"The ERP has fewer products than the online store. What should we compare before rerunning a full import?","dateCreated":"2026-12-01T07:33:46.000Z","answerCount":1,"keywords":"Odoo, Integrations, Data Migration","suggestedAnswer":[{"@type":"Answer","text":"Compare the exact import scope: store, publication status, sales channel, product type and any connector filters. Check whether the count refers to product templates, variants or individual stock items, since those totals can differ. Review failed records and external identifiers before starting another import. Select one missing product and trace its eligibility, API response and mapping. Establish which connector and version are installed before applying advice from another integration. Reimporting everything without understanding the missing subset can create duplicates or overwrite maintained data.","dateCreated":"2026-12-01T07:46:27.000Z","url":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-07/#post-editorial-20261202-07-answer","author":{"@type":"Person","name":"Sajjal Bajaj"}}]}
+---

@@ -1,0 +1,12 @@
+---
+layout: "forum-question"
+title: "How do we preserve external record identifiers during an ERP migration?"
+description: "Our new ERP must reconnect to an existing store and service platform. What should we do with the identifiers from the old systems?"
+permalink: "/forum/questions/editorial-20261202-20/"
+forum_id: "editorial-20261202-20"
+tags: ["Odoo","Data Migration","Integrations"]
+schema_type: "QAPage"
+date: "2026-12-02T05:19:15.000Z"
+last_modified_at: "2026-12-02T05:39:57.000Z"
+qa_entity: {"@type":"Question","@id":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-20/#question","name":"How do we preserve external record identifiers during an ERP migration?","text":"Our new ERP must reconnect to an existing store and service platform. What should we do with the identifiers from the old systems?","dateCreated":"2026-12-02T05:19:15.000Z","answerCount":1,"keywords":"Odoo, Data Migration, Integrations","suggestedAnswer":[{"@type":"Answer","text":"Inventory the identifiers used by each integration and distinguish them from human-readable document numbers. Build a mapping from source records to target records and identify which external values must remain stable. Test an update to a migrated record before enabling automatic synchronisation. Include duplicate source identifiers, missing mappings and records created during cutover. Keep the mapping under controlled access and retain enough audit history for support. A successful data import does not prove that external systems can still locate the same customer, product or order.","dateCreated":"2026-12-02T05:39:57.000Z","url":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-20/#post-editorial-20261202-20-answer","author":{"@type":"Person","name":"Sajjal Bajaj"}}]}
+---

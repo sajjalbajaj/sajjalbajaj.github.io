@@ -1,0 +1,12 @@
+---
+layout: "forum-question"
+title: "How can we prevent automated follow-up messages after a deal is closed?"
+description: "We want reminders for active opportunities, but customers should not receive follow-ups after the deal is won, lost or withdrawn. What should we test?"
+permalink: "/forum/questions/editorial-20261202-23/"
+forum_id: "editorial-20261202-23"
+tags: ["Odoo","Automation","CRM"]
+schema_type: "QAPage"
+date: "2026-12-02T06:03:58.000Z"
+last_modified_at: "2026-12-02T06:27:35.000Z"
+qa_entity: {"@type":"Question","@id":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-23/#question","name":"How can we prevent automated follow-up messages after a deal is closed?","text":"We want reminders for active opportunities, but customers should not receive follow-ups after the deal is won, lost or withdrawn. What should we test?","dateCreated":"2026-12-02T06:03:58.000Z","answerCount":1,"keywords":"Odoo, Automation, CRM","suggestedAnswer":[{"@type":"Answer","text":"Define the eligibility rules at the time a message is sent, not only when the follow-up was first scheduled. Include deal state, ownership, customer contact preferences and any manual pause. Test a record that changes state after entering the queue and a repeated processing attempt. Give the sales owner a way to inspect and stop pending actions. Start with controlled recipients and record what triggered each message. The acceptance result should demonstrate that closed or ineligible deals are excluded even when an older reminder is still waiting.","dateCreated":"2026-12-02T06:27:35.000Z","url":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-23/#post-editorial-20261202-23-answer","author":{"@type":"Person","name":"Sajjal Bajaj"}}]}
+---

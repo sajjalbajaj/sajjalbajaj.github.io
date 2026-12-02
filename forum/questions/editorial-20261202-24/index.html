@@ -1,0 +1,12 @@
+---
+layout: "forum-question"
+title: "How should we decide whether a production issue needs a rollback or a workaround?"
+description: "A release introduces a problem for some users. What information should the delivery team collect before choosing the next action?"
+permalink: "/forum/questions/editorial-20261202-24/"
+forum_id: "editorial-20261202-24"
+tags: ["Odoo","Deployment","Go-live"]
+schema_type: "QAPage"
+date: "2026-12-02T06:15:59.000Z"
+last_modified_at: "2026-12-02T06:30:29.000Z"
+qa_entity: {"@type":"Question","@id":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-24/#question","name":"How should we decide whether a production issue needs a rollback or a workaround?","text":"A release introduces a problem for some users. What information should the delivery team collect before choosing the next action?","dateCreated":"2026-12-02T06:15:59.000Z","answerCount":1,"keywords":"Odoo, Deployment, Go-live","suggestedAnswer":[{"@type":"Answer","text":"Assess the affected workflows, number of users, data integrity and whether safe operation can continue. Identify the last known good version and confirm what a rollback would do to data or integrations changed since deployment. Compare that with a contained workaround and the time needed for a verified fix. Use the agreed release decision owner and document the reason for the choice. Avoid treating a code rollback as proof that all business effects are reversed. After recovery, reconcile affected transactions and communicate the next update time.","dateCreated":"2026-12-02T06:30:29.000Z","url":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-24/#post-editorial-20261202-24-answer","author":{"@type":"Person","name":"Sajjal Bajaj"}}]}
+---

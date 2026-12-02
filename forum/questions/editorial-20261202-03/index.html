@@ -1,0 +1,12 @@
+---
+layout: "forum-question"
+title: "Why can agents send ticket emails while customer replies never reach the ticket?"
+description: "Our support team can email customers from a ticket, but replies stay in a mailbox and do not appear in the conversation. Where should we investigate?"
+permalink: "/forum/questions/editorial-20261202-03/"
+forum_id: "editorial-20261202-03"
+tags: ["Odoo","Helpdesk","Integrations"]
+schema_type: "QAPage"
+date: "2026-12-01T04:57:06.000Z"
+last_modified_at: "2026-12-01T05:21:51.000Z"
+qa_entity: {"@type":"Question","@id":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-03/#question","name":"Why can agents send ticket emails while customer replies never reach the ticket?","text":"Our support team can email customers from a ticket, but replies stay in a mailbox and do not appear in the conversation. Where should we investigate?","dateCreated":"2026-12-01T04:57:06.000Z","answerCount":1,"keywords":"Odoo, Helpdesk, Integrations","suggestedAnswer":[{"@type":"Answer","text":"Trace one reply from the customer address through the mail provider to the intended Odoo database. Compare the reply-to address on the outgoing message with the address actually receiving the response. Check forwarding or incoming-mail processing and inspect the provider's delivery result. Confirm whether a new message and a reply follow different routes. Keep the original message headers available to the administrator, with private details redacted when sharing evidence. A successful outgoing email test only proves that the sending path works; the return path needs its own acceptance test.","dateCreated":"2026-12-01T05:21:51.000Z","url":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-03/#post-editorial-20261202-03-answer","author":{"@type":"Person","name":"Sajjal Bajaj"}}]}
+---

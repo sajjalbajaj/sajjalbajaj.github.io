@@ -1,0 +1,12 @@
+---
+layout: "forum-question"
+title: "How should we distinguish the customer company from its billing and delivery contacts?"
+description: "Our customer spreadsheet mixes company names, employees and branch addresses. How should we structure the information before importing contacts?"
+permalink: "/forum/questions/editorial-20261202-13/"
+forum_id: "editorial-20261202-13"
+tags: ["Odoo","CRM","Sales","Inventory"]
+schema_type: "QAPage"
+date: "2026-12-02T03:35:16.000Z"
+last_modified_at: "2026-12-02T03:54:15.000Z"
+qa_entity: {"@type":"Question","@id":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-13/#question","name":"How should we distinguish the customer company from its billing and delivery contacts?","text":"Our customer spreadsheet mixes company names, employees and branch addresses. How should we structure the information before importing contacts?","dateCreated":"2026-12-02T03:35:16.000Z","answerCount":1,"keywords":"Odoo, CRM, Sales, Inventory","suggestedAnswer":[{"@type":"Answer","text":"Agree which record represents the commercial customer and which records represent contact people or operational addresses. Keep a stable external identifier for each record and explicitly map the parent relationship. Ask the business owner to validate the billing and delivery choices using representative orders. Include a customer with several branches and a person who changes role. Resolve duplicates before importing, but do not merge records solely because their names look similar. A small trial should show that quotations, invoices and deliveries select the intended details without manual corrections.","dateCreated":"2026-12-02T03:54:15.000Z","url":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-13/#post-editorial-20261202-13-answer","author":{"@type":"Person","name":"Sajjal Bajaj"}}]}
+---

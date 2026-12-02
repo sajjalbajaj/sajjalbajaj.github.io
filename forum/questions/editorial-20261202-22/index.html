@@ -1,0 +1,12 @@
+---
+layout: "forum-question"
+title: "Why might an ERP dashboard lag behind the transaction screens?"
+description: "An order is visible in the application but has not appeared in the management dashboard. How do we tell a refresh delay from a data issue?"
+permalink: "/forum/questions/editorial-20261202-22/"
+forum_id: "editorial-20261202-22"
+tags: ["Odoo","Reporting","Integrations"]
+schema_type: "QAPage"
+date: "2026-12-02T05:47:49.000Z"
+last_modified_at: "2026-12-02T06:02:13.000Z"
+qa_entity: {"@type":"Question","@id":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-22/#question","name":"Why might an ERP dashboard lag behind the transaction screens?","text":"An order is visible in the application but has not appeared in the management dashboard. How do we tell a refresh delay from a data issue?","dateCreated":"2026-12-02T05:47:49.000Z","answerCount":1,"keywords":"Odoo, Reporting, Integrations","suggestedAnswer":[{"@type":"Answer","text":"Trace the record through the dashboard's actual data path and note when each step last ran successfully. Compare refresh schedules, extraction filters and the transaction state required for inclusion. Check time zones and whether a failed load left the dashboard showing an older snapshot. Test one known record end to end instead of changing totals manually. Agree a visible freshness indicator and an owner for failed refreshes. Managers should be able to tell how current a report is before using it to make an operational decision.","dateCreated":"2026-12-02T06:02:13.000Z","url":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-22/#post-editorial-20261202-22-answer","author":{"@type":"Person","name":"Sajjal Bajaj"}}]}
+---

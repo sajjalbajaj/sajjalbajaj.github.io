@@ -1,0 +1,146 @@
+[
+  [
+    "Odoo.sh deployment",
+    "Why does the licence expiry shown in Odoo differ from our subscription invoice?",
+    "We purchased an annual subscription, but the production database shows an earlier expiry date. What should we check before changing any settings?",
+    "Compare the subscription reference, purchased user count and contractual dates with the production database linked to the subscription. Capture the warning text, database identifier and the date shown in the account portal. Check whether the issue began after a database transfer, upgrade or subscription amendment. Ask Odoo support or the account manager to reconcile the records when they differ. Avoid editing expiry values or adding guessed system parameters: that can hide the symptom without fixing the subscription link. Keep screenshots and the purchase reference together so support can trace the discrepancy."
+  ],
+  [
+    "Helpdesk and email integration",
+    "Does an Odoo email alias require a separate mailbox at our email provider?",
+    "We want to use sales and support addresses with our company domain. Do we need to create a full mailbox for every address?",
+    "Start by separating the business address from the route that delivers its messages to Odoo. Depending on your hosting and mail provider, that route might use forwarding, an incoming mailbox or a dedicated subdomain. An alias configured inside Odoo is not proof that the external provider will accept and deliver mail for that address. Ask the mail administrator to confirm the chosen routing method, sender configuration and ownership of each address. Test a new external message and a reply to an existing conversation before replacing the addresses customers currently use."
+  ],
+  [
+    "Helpdesk and email integration",
+    "Why can agents send ticket emails while customer replies never reach the ticket?",
+    "Our support team can email customers from a ticket, but replies stay in a mailbox and do not appear in the conversation. Where should we investigate?",
+    "Trace one reply from the customer address through the mail provider to the intended Odoo database. Compare the reply-to address on the outgoing message with the address actually receiving the response. Check forwarding or incoming-mail processing and inspect the provider's delivery result. Confirm whether a new message and a reply follow different routes. Keep the original message headers available to the administrator, with private details redacted when sharing evidence. A successful outgoing email test only proves that the sending path works; the return path needs its own acceptance test."
+  ],
+  [
+    "Odoo.sh deployment and integrations",
+    "Why do customer email tests behave differently on staging and production?",
+    "An email workflow behaves differently on our staging copy. How should we test it without accidentally contacting real customers?",
+    "First establish whether staging is intentionally configured to prevent external effects. Odoo documents neutralisation for non-production databases, so inspect the environment before treating blocked sending as a fault. Compare the relevant settings with production without copying production credentials indiscriminately. Use an approved test recipient and a narrowly scoped test if external sending must be enabled. Include scheduled jobs, payment providers and integrations in the review because a copied database can contain live customer records. Record every temporary change and restore the agreed safe staging configuration after testing."
+  ],
+  [
+    "Inventory and packages",
+    "Should a pallet barcode identify the product or the physical pallet?",
+    "We use pallets in the warehouse and are unsure whether the barcode should repeat the product code or identify each pallet separately.",
+    "Decide what the operator needs to identify when scanning. A product code identifies the item type, while an identifier for a physical pallet lets you follow that particular handling unit and its contents. Define the relationship between the pallet, products, quantities and any lot numbers. Agree when a pallet identifier is created and what happens during splitting or repacking. Test two pallets containing the same product: scanning one should not ambiguously select the other. Keep the product master and the physical handling-unit labels understandable to warehouse operators."
+  ],
+  [
+    "Inventory and traceability",
+    "How should we handle a pallet containing several products or lots?",
+    "A shipment can contain a mixed pallet. What information should we record so picking and receiving remain traceable?",
+    "Record the actual contents rather than assuming one pallet always equals one product. Identify each product, quantity and relevant lot or serial number, and connect those entries to the handling unit used in the transfer. Agree how operators update the contents when a pallet is opened, split or repacked. Test receiving a mixed pallet, moving it and delivering only part of its contents. The remaining balance should still be explainable by product and tracking identifier. Confirm the package and barcode workflow supported by the installed configuration before printing labels in bulk."
+  ],
+  [
+    "Integration and product data",
+    "Why might an online-store connector import only some of our products?",
+    "The ERP has fewer products than the online store. What should we compare before rerunning a full import?",
+    "Compare the exact import scope: store, publication status, sales channel, product type and any connector filters. Check whether the count refers to product templates, variants or individual stock items, since those totals can differ. Review failed records and external identifiers before starting another import. Select one missing product and trace its eligibility, API response and mapping. Establish which connector and version are installed before applying advice from another integration. Reimporting everything without understanding the missing subset can create duplicates or overwrite maintained data."
+  ],
+  [
+    "Integration and product status",
+    "How should we test a product-status change between Odoo and an online store?",
+    "We want a field change in the ERP to update a product's publication status in the store. How can we confirm the mapping is correct?",
+    "Write down the intended meaning of each field and the direction of synchronisation. A sales-eligibility flag, an archive action and a storefront publication status may represent different business decisions. Test one controlled product through activation and deactivation, then inspect the store record and connector log. Include a retry and a conflicting store-side edit. Confirm whether the mapping is standard connector behaviour or a custom rule. Agree the expected handling of variants and sales channels before extending the change to the full catalogue."
+  ],
+  [
+    "Sales and invoicing",
+    "How should a deposit be reconciled with the final customer invoice?",
+    "A customer pays a deposit before delivery. We want the final invoice to show the remaining amount clearly and avoid charging the deposit twice.",
+    "Start with the agreed commercial arrangement and the invoicing workflow supported by the installed version. Odoo provides a down-payment flow, but the team should test how the deposit invoice, recorded payment and final invoice relate in your configuration. Review the deduction of the previously invoiced deposit before posting the final document. Include a partial delivery and a cancellation in the test plan. Have the finance owner confirm the accounting and tax treatment. The acceptance check is a clear chain from the original order to the deposit, final charge and remaining receivable."
+  ],
+  [
+    "Sales and invoicing",
+    "Does issuing a credit note also return stock and refund the customer?",
+    "We need to correct an invoice after a return. Which parts of the process should finance and the warehouse verify separately?",
+    "Treat the document correction, physical return and movement of money as related steps with separate evidence. Odoo's credit-note guidance identifies additional payment and return actions when money or goods must be returned. Confirm the original invoice, credited quantities and reason before validating the correction. The warehouse should record what was actually received and its condition, while finance checks whether a refund or allocation against another invoice is required. Reconcile the documents at the end so an approved credit is not mistaken for proof that goods or cash have already moved."
+  ],
+  [
+    "Inventory and expiration dates",
+    "How can we prepare expiry-date tracking before receiving perishable goods?",
+    "We are introducing products with a shelf life. What information should purchasing and the warehouse agree before the first receipt?",
+    "Define which products need lot tracking, which dates suppliers provide and how those dates will be checked at receipt. Odoo documents expiry-date tracking and removal strategies, but the configuration needs to match your operating rules. Agree minimum remaining shelf life, inspection ownership and the treatment of missing or unreadable dates. Test two lots with different dates and a customer requirement that limits which stock is acceptable. Also define how expiring stock is reviewed and segregated. A date on the product record is not enough unless the received lot and warehouse process use it consistently."
+  ],
+  [
+    "Manufacturing and traceability",
+    "What should we record when an approved component substitution is used?",
+    "Production occasionally uses an alternative component. How can we keep the job history clear without silently rewriting the standard material list?",
+    "Capture the component actually consumed, the quantity and the approval authorising the substitution. Record the reason and any effect on quality checks, cost or customer specifications. Keep the standard bill of materials under controlled ownership rather than changing it for every exceptional job. Test whether the installed manufacturing workflow preserves the actual consumption and required tracking identifiers. If the substitute becomes routine, review a formal revision separately. The production record should let someone explain which material went into the finished item and why it was acceptable."
+  ],
+  [
+    "CRM and sales",
+    "How should we distinguish the customer company from its billing and delivery contacts?",
+    "Our customer spreadsheet mixes company names, employees and branch addresses. How should we structure the information before importing contacts?",
+    "Agree which record represents the commercial customer and which records represent contact people or operational addresses. Keep a stable external identifier for each record and explicitly map the parent relationship. Ask the business owner to validate the billing and delivery choices using representative orders. Include a customer with several branches and a person who changes role. Resolve duplicates before importing, but do not merge records solely because their names look similar. A small trial should show that quotations, invoices and deliveries select the intended details without manual corrections."
+  ],
+  [
+    "Sales and delivery",
+    "How should we manage an order with a different promised date for each line?",
+    "Some products can ship this week while others have a longer lead time. How should we document the customer's delivery commitment?",
+    "Agree whether the customer expects one complete shipment or permits split deliveries. Record the promise at the level your business uses to judge performance, including which date applies to each product or shipment. Check how the installed sales and warehouse configuration turns those commitments into operational dates. Test the effect of changing one line after confirmation. Confirm any extra freight charges and communicate revised dates to the customer. The order should distinguish the original commitment, the current expected date and the actual dispatch rather than treating them as interchangeable."
+  ],
+  [
+    "Inventory and warehouse operations",
+    "How can we investigate stock that appears in the wrong warehouse?",
+    "A product has the correct total quantity but some stock is assigned to an unexpected warehouse. What should we review first?",
+    "Take a location-level snapshot and compare it with the physical count. Trace recent receipts, deliveries and internal movements for the affected product, including their source and destination locations. Check whether the issue is a wrong location selection, a missing physical movement or an incorrect opening import. Avoid correcting only the company-wide total because that can leave the warehouse allocation wrong. Agree an approved correction and then test the original workflow that caused the difference. Preserve the investigation evidence so the same configuration or data-entry issue can be prevented."
+  ],
+  [
+    "Purchasing and inventory",
+    "How should we handle a damaged quantity found during supplier receipt?",
+    "A supplier delivers the ordered quantity, but some items arrive damaged. How can we avoid treating every unit as usable stock?",
+    "Record the quantity physically received and identify the damaged units and their condition. Follow the agreed inspection or segregation process so unavailable material is distinguishable from stock ready for use. Purchasing should contact the supplier and record whether replacement, return or a commercial adjustment is expected. Finance should match the final billing position to that decision. Test a receipt with both usable and damaged quantities, then follow the replacement or return to completion. Do not assume a correct receipt total proves that the full quantity can fulfil customer demand."
+  ],
+  [
+    "Helpdesk and approvals",
+    "How should support handle a customer request that also needs a commercial approval?",
+    "An agent can diagnose the issue, but the proposed replacement or additional work needs approval from sales. How can the ticket remain clear?",
+    "Keep the technical finding, proposed action and approval decision distinct in the ticket history. Name the person responsible for obtaining approval and give the pending step a review date. Document which work may proceed and which must wait. Include the approved scope and customer communication before the agent closes the issue. Test rejection and an unavailable approver as well as approval. The support status should explain the next operational action; it should not imply that a replacement or charge has been authorised merely because investigation is complete."
+  ],
+  [
+    "Field service and rental",
+    "What should happen when rented equipment is exchanged during a service visit?",
+    "A technician replaces a faulty rented unit with another unit. How should the office preserve the equipment and customer history?",
+    "Record the identifier of the unit removed, the replacement unit, the customer site and the effective exchange date. Confirm the condition and destination of the returned equipment, including any repair work required. Review how the rental agreement and future service visits should reference the replacement. Include ownership of accessories and any customer acknowledgement. Test the exchange across the rental, inventory and service workflows supported by your implementation. The history should show which unit the customer held before and after the visit without leaving both units assigned indefinitely."
+  ],
+  [
+    "Project delivery and UAT",
+    "How should we document a defect that is fixed but not yet retested?",
+    "Developers mark issues as completed after making a fix, but business users have not confirmed the result. What status and evidence should we use?",
+    "Separate implementation of the fix from acceptance of the outcome. Record the version or environment containing the change, the original reproduction steps and the expected result. Assign a tester and keep the issue awaiting retest until that person executes the affected scenario. Include a check for related behaviour that could have regressed. If retesting is blocked, record the blocker rather than counting the issue as passed. Release reporting should show which defects are awaiting business confirmation so the go-live decision uses actual evidence."
+  ],
+  [
+    "Data migration and integrations",
+    "How do we preserve external record identifiers during an ERP migration?",
+    "Our new ERP must reconnect to an existing store and service platform. What should we do with the identifiers from the old systems?",
+    "Inventory the identifiers used by each integration and distinguish them from human-readable document numbers. Build a mapping from source records to target records and identify which external values must remain stable. Test an update to a migrated record before enabling automatic synchronisation. Include duplicate source identifiers, missing mappings and records created during cutover. Keep the mapping under controlled access and retain enough audit history for support. A successful data import does not prove that external systems can still locate the same customer, product or order."
+  ],
+  [
+    "Access rights and integrations",
+    "What access should an integration account have in the ERP?",
+    "A connector currently uses a highly privileged account. How can we assess the access it actually needs?",
+    "List the operations the connector performs and the records it must read or change. Create a dedicated service identity with permissions matching that scope, then test normal transactions and expected failures in a safe environment. Review company boundaries, exports and indirect access through related records. Store credentials securely and define rotation, monitoring and ownership. Avoid using a person's everyday login as the long-term integration identity. Record any permission that cannot be reduced yet, with a reason and a review owner, so exceptions do not become invisible."
+  ],
+  [
+    "Reporting and integration",
+    "Why might an ERP dashboard lag behind the transaction screens?",
+    "An order is visible in the application but has not appeared in the management dashboard. How do we tell a refresh delay from a data issue?",
+    "Trace the record through the dashboard's actual data path and note when each step last ran successfully. Compare refresh schedules, extraction filters and the transaction state required for inclusion. Check time zones and whether a failed load left the dashboard showing an older snapshot. Test one known record end to end instead of changing totals manually. Agree a visible freshness indicator and an owner for failed refreshes. Managers should be able to tell how current a report is before using it to make an operational decision."
+  ],
+  [
+    "Automation and CRM",
+    "How can we prevent automated follow-up messages after a deal is closed?",
+    "We want reminders for active opportunities, but customers should not receive follow-ups after the deal is won, lost or withdrawn. What should we test?",
+    "Define the eligibility rules at the time a message is sent, not only when the follow-up was first scheduled. Include deal state, ownership, customer contact preferences and any manual pause. Test a record that changes state after entering the queue and a repeated processing attempt. Give the sales owner a way to inspect and stop pending actions. Start with controlled recipients and record what triggered each message. The acceptance result should demonstrate that closed or ineligible deals are excluded even when an older reminder is still waiting."
+  ],
+  [
+    "Go-live and support",
+    "How should we decide whether a production issue needs a rollback or a workaround?",
+    "A release introduces a problem for some users. What information should the delivery team collect before choosing the next action?",
+    "Assess the affected workflows, number of users, data integrity and whether safe operation can continue. Identify the last known good version and confirm what a rollback would do to data or integrations changed since deployment. Compare that with a contained workaround and the time needed for a verified fix. Use the agreed release decision owner and document the reason for the choice. Avoid treating a code rollback as proof that all business effects are reversed. After recovery, reconcile affected transactions and communicate the next update time."
+  ]
+]

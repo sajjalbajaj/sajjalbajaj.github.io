@@ -1,0 +1,12 @@
+---
+layout: "forum-question"
+title: "Why do customer email tests behave differently on staging and production?"
+description: "An email workflow behaves differently on our staging copy. How should we test it without accidentally contacting real customers?"
+permalink: "/forum/questions/editorial-20261202-04/"
+forum_id: "editorial-20261202-04"
+tags: ["Odoo","Deployment","Odoo.sh","Integrations"]
+schema_type: "QAPage"
+date: "2026-12-01T05:34:07.000Z"
+last_modified_at: "2026-12-01T05:54:49.000Z"
+qa_entity: {"@type":"Question","@id":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-04/#question","name":"Why do customer email tests behave differently on staging and production?","text":"An email workflow behaves differently on our staging copy. How should we test it without accidentally contacting real customers?","dateCreated":"2026-12-01T05:34:07.000Z","answerCount":1,"keywords":"Odoo, Deployment, Odoo.sh, Integrations","suggestedAnswer":[{"@type":"Answer","text":"First establish whether staging is intentionally configured to prevent external effects. Odoo documents neutralisation for non-production databases, so inspect the environment before treating blocked sending as a fault. Compare the relevant settings with production without copying production credentials indiscriminately. Use an approved test recipient and a narrowly scoped test if external sending must be enabled. Include scheduled jobs, payment providers and integrations in the review because a copied database can contain live customer records. Record every temporary change and restore the agreed safe staging configuration after testing.","dateCreated":"2026-12-01T05:54:49.000Z","url":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-04/#post-editorial-20261202-04-answer","author":{"@type":"Person","name":"Sajjal Bajaj"}}]}
+---

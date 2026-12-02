@@ -1,0 +1,12 @@
+---
+layout: "forum-question"
+title: "How can we investigate stock that appears in the wrong warehouse?"
+description: "A product has the correct total quantity but some stock is assigned to an unexpected warehouse. What should we review first?"
+permalink: "/forum/questions/editorial-20261202-15/"
+forum_id: "editorial-20261202-15"
+tags: ["Odoo","Inventory"]
+schema_type: "QAPage"
+date: "2026-12-02T04:03:14.000Z"
+last_modified_at: "2026-12-02T04:12:35.000Z"
+qa_entity: {"@type":"Question","@id":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-15/#question","name":"How can we investigate stock that appears in the wrong warehouse?","text":"A product has the correct total quantity but some stock is assigned to an unexpected warehouse. What should we review first?","dateCreated":"2026-12-02T04:03:14.000Z","answerCount":1,"keywords":"Odoo, Inventory","suggestedAnswer":[{"@type":"Answer","text":"Take a location-level snapshot and compare it with the physical count. Trace recent receipts, deliveries and internal movements for the affected product, including their source and destination locations. Check whether the issue is a wrong location selection, a missing physical movement or an incorrect opening import. Avoid correcting only the company-wide total because that can leave the warehouse allocation wrong. Agree an approved correction and then test the original workflow that caused the difference. Preserve the investigation evidence so the same configuration or data-entry issue can be prevented.","dateCreated":"2026-12-02T04:12:35.000Z","url":"https://www.sajjalbajaj.in/forum/questions/editorial-20261202-15/#post-editorial-20261202-15-answer","author":{"@type":"Person","name":"Sajjal Bajaj"}}]}
+---
