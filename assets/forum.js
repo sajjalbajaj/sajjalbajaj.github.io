@@ -34,6 +34,10 @@
   const escape = value => String(value ?? '').replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
   const date = value => new Intl.DateTimeFormat('en-IN', {dateStyle:'medium',timeStyle:'long',timeZone:'Asia/Kolkata'}).format(new Date(value * 1000));
   const query = new URLSearchParams(location.search);
+  // Guide context belongs in the fragment so every article links to the same
+  // crawlable forum page. Capture it before list navigation clears the hash.
+  // Previously shared query-string links continue to work.
+  const guideContext = new URLSearchParams(location.hash.slice(1));
   root.innerHTML = `
     <div class="f-heading"><div><p class="f-muted">${escape(ownerName)} · Community</p><h1>${escape(root.dataset.topicTitle || (site === 'sajjal' ? 'Odoo, discussed together.' : 'Build, ask, figure it out.'))}</h1><p class="f-muted">${site === 'sajjal' ? 'Questions from real implementations. Practical answers from guides and the community.' : 'Discuss a guide, share an issue, and work through it with Ankush and the community.'}</p></div><button class="f-primary" id="f-ask">Ask a question</button></div>
     <div id="f-message" class="f-notice" role="status" aria-live="polite"></div>
@@ -185,8 +189,9 @@
       let draft = {};
       try { draft = JSON.parse(localStorage.getItem(`${storageKey}-draft`) || '{}'); } catch (_) { /* Ignore an old draft with an invalid format. */ }
       requestKey = draft.request_key || requestKey;
-      $('#f-title').value = draft.title || (query.get('title') ? `Question about ${query.get('title')}`.slice(0,180) : '');
-      $('#f-context').value = draft.context || (query.get('guide') || '');
+      const guideTitle = guideContext.get('title') || query.get('title');
+      $('#f-title').value = draft.title || (guideTitle ? `Question about ${guideTitle}`.slice(0,180) : '');
+      $('#f-context').value = draft.context || guideContext.get('guide') || query.get('guide') || '';
       $('#f-body').value = draft.body || '';
     }
     $('#f-author-preview').textContent = composingReply ? 'Preview your public display name before publishing. The original question author keeps their anonymous label.' : 'Public author · Question author. Your contact details stay private.';

@@ -169,4 +169,4 @@ question URLs stable and removes pages for discussions no longer publicly visibl
 The Pages workflow runs this step on every deployment and on an hourly schedule.
 New questions show tags immediately in the live forum; their static search pages and
 new replies are refreshed on the next successful build. Check with
-`node --test scripts/test_forum_seo.mjs` and `node --check assets/forum.js`.
+`node --test scripts/test_forum_*.mjs` and `node --check assets/forum.js`.
