@@ -1,0 +1,11 @@
+{%- assign lines = include.body | newline_to_br | split: '<br />' -%}
+{%- for line in lines -%}
+  {%- assign clean_line = line | strip -%}
+  {%- assign prefix = clean_line | slice: 0, 8 -%}
+  {%- if prefix == 'https://' -%}
+    {%- unless clean_line contains ' ' -%}
+      <a href="{{ clean_line | escape }}" rel="noopener noreferrer">{{ clean_line | escape }}</a>
+    {%- else -%}{{ line | escape }}{%- endunless -%}
+  {%- else -%}{{ line | escape }}{%- endif -%}
+  {%- unless forloop.last -%}<br>{%- endunless -%}
+{%- endfor -%}

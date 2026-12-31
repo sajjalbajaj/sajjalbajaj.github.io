@@ -66,7 +66,7 @@ export async function syncForum(fixture, root = projectRoot) {
         schema:answers.length ? entity : null});
     }
   }
-  await Promise.all(Array.from({length:4},readTopics));
+  await Promise.all(Array.from({length:8},readTopics));
   records.sort((a,b) => b.created - a.created || a.id.localeCompare(b.id));
   // All reads and validation finish before replacing generated pages. Never publish a partial snapshot.
   for (const directory of ['forum/questions','forum/tags']) {

@@ -210,7 +210,7 @@ language sql stable security invoker set search_path='' as $$
     (select count(*)-1 from public.posts p where p.topic=t.id and not p.hidden) as replies
   from public.topics t where t.site=p_site and exists(
     select 1 from public.posts root where root.topic=t.id and root.parent is null and not root.hidden
-  ) order by t.created desc limit 200;
+  ) order by t.created desc limit 1000;
 $$;
 revoke all on function public.forum_topics(text) from public,anon,authenticated;
 grant execute on function public.forum_topics(text) to service_role;

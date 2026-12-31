@@ -266,7 +266,7 @@ def topics(site):
     with database() as db:
         rows = db.execute('''SELECT t.id,t.title,t.context,t.state,t.created,
             (SELECT count(*)-1 FROM posts p WHERE p.topic=t.id AND hidden=0) replies
-            FROM topics t WHERE site=? AND EXISTS (SELECT 1 FROM posts root WHERE root.topic=t.id AND root.parent IS NULL AND root.hidden=0) ORDER BY created DESC LIMIT 200''', (site,)).fetchall()
+            FROM topics t WHERE site=? AND EXISTS (SELECT 1 FROM posts root WHERE root.topic=t.id AND root.parent IS NULL AND root.hidden=0) ORDER BY created DESC LIMIT 1000''', (site,)).fetchall()
     return jsonify(topics=[dict(row) for row in rows])
 
 

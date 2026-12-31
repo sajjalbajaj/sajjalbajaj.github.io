@@ -11,7 +11,7 @@ layout: default
   {% for post in discussion.posts %}
     <section class="f-post" id="post-{{ post.id | escape }}">
       <div class="f-meta"><strong>{{ post.display | escape }}</strong><time datetime="{{ post.created_iso }}">{{ post.created_display | escape }}</time></div>
-      <div class="f-post-body">{{ post.body | escape | newline_to_br }}</div>
+      <div class="f-post-body">{% include forum-post-body.html body=post.body %}</div>
       {% assign source_start = post.source | slice: 0, 8 %}
       {% if source_start == 'https://' %}<p><a href="{{ post.source | escape }}" rel="noopener">Read the source</a></p>{% endif %}
     </section>

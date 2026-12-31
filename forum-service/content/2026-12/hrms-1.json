@@ -1,0 +1,212 @@
+[
+  [
+    "Employee Records",
+    "Which employee details should an HRMS collect before a new starter's first day?",
+    "We want an onboarding record that is useful without collecting every possible field immediately. What should be ready first?",
+    "Start with the information required to identify the employee, their employing company, manager, department, start date and working arrangement. Separate operational contact details from private information that only authorised HR staff need. Assign owners for completing payroll, access and equipment prerequisites through their approved processes. Test a new starter who is also a system user and one who is not. The initial record should make responsibility clear while allowing sensitive or later-stage information to be collected at the right point.",
+    "odoo-employees-hr-hub"
+  ],
+  [
+    "Onboarding",
+    "How should an HRMS onboarding checklist assign work across HR, IT and the manager?",
+    "New-starter tasks are spread across departments and nobody sees the complete readiness position. What should the checklist show?",
+    "Give each task a responsible owner, expected completion date and evidence of completion. Identify dependencies such as an approved start date before provisioning access or a role confirmation before assigning equipment. Keep an overall onboarding coordinator who can resolve blockers across departments. Distinguish planned tasks from actions actually completed. Review a representative new starter from offer acceptance through the first working day and confirm that the manager can see what remains outstanding without receiving private payroll information.",
+    "odoo-employees-hr-hub"
+  ],
+  [
+    "Attendance",
+    "How should HR review a missing employee checkout?",
+    "An employee forgot to check out and the recorded working time is wrong. What should happen before correcting it?",
+    "Confirm the actual shift using the approved evidence available to the manager and employee. Check whether the record has already contributed to a payroll or reporting process. Record the requested correction, reason, reviewer and effective time rather than silently replacing the value. If the source error affects downstream work entries, review those dependencies after the correction. Keep a practical route for genuine mistakes while monitoring repeated exceptions. A corrected attendance record should remain explainable to the people authorised to review it.",
+    "odoo-attendance-correction-approval"
+  ],
+  [
+    "Time Off",
+    "How should we choose leave types before configuring an HRMS?",
+    "Different teams use different labels for similar absences. How can we define a maintainable set of leave types?",
+    "Group absences according to policy differences that affect entitlement, approval, reporting or payroll treatment. Agree the meaning of each type with HR and the relevant policy owner before configuring balances. Keep employee-facing names understandable and document any supporting evidence required. Test a request for each type, including who can approve it and who can view its details. Avoid creating separate types merely for every wording variation. Employment entitlement decisions should come from the approved policy and applicable professional advice, not from the default software labels.",
+    "odoo-time-off"
+  ],
+  [
+    "Recruitment",
+    "How should recruitment stages reflect real hiring decisions?",
+    "Our applicant pipeline has many stages that overlap. What would make it easier for recruiters and hiring managers to use?",
+    "Choose stages that correspond to meaningful decisions, such as screening completed, interview feedback received or an offer under review. Keep individual calls and document requests as actions within the process. Define who may move an application and the evidence needed at each transition. Test the same applicant with two recruiters to reveal inconsistent interpretations. Retain a clear outcome for withdrawn or unsuccessful applications. The pipeline should explain the current hiring position without turning every administrative task into another stage.",
+    "odoo-recruitment"
+  ],
+  [
+    "Recruitment",
+    "How should we handle a candidate who applies for two different vacancies?",
+    "The same person has submitted applications for separate jobs. Should the records be merged?",
+    "Distinguish the person's identity from each application and its vacancy-specific evaluation. Compare the job, application date and recruitment history before treating records as duplicates. Preserve the appropriate interview notes and decisions for each role. Check the installed recruitment workflow before merging or linking anything, because shared contact details alone do not prove the applications represent the same process. Agree how recruiters coordinate candidate communication so parallel consideration does not produce contradictory messages or expose another hiring team's restricted feedback.",
+    "odoo-recruitment-duplicate-candidate-records"
+  ],
+  [
+    "Payroll",
+    "What employee and contract information should be checked before the first payroll run?",
+    "We are preparing payroll for newly imported employees. What should be validated before processing payslips?",
+    "Reconcile the employee identifiers, employing company, effective contract dates, working schedule and approved compensation inputs. Confirm which country-specific payroll configuration and professional review apply to the organisation. Validate the source records that feed work entries and investigate conflicts before processing. Use an authorised comparison of representative employees against approved payroll expectations. Keep access to salary and banking details restricted throughout the exercise. An import completing successfully does not establish that the pay-driving information is correct or that the configured calculation has been accepted.",
+    "odoo-payroll-overview"
+  ],
+  [
+    "Payroll",
+    "How should payroll work-entry conflicts be investigated without hiding the source problem?",
+    "A payroll review shows conflicting work entries. What is a sound sequence for resolving them?",
+    "Identify the affected employee, period and source records before editing the payroll result. Compare the relevant contract, attendance, planned work and approved absence information used in that implementation. Establish which source is incorrect and have its owner approve the correction. Review the resulting work entries and any already processed payroll dependency afterwards. Retain the evidence needed to explain the change. A manually adjusted output may make a payslip look plausible while leaving the same underlying conflict ready to recur in the next period.",
+    "odoo-payroll-work-entry-conflicts"
+  ],
+  [
+    "Employee Records",
+    "How should HRMS distinguish an employee record from a system user account?",
+    "Some employees need self-service access while others only need HR records. How should we plan the relationship?",
+    "Treat the employment record and application access as related but separate responsibilities. Identify which people require a login, what self-service functions they need and which company or team data they may see. Test a user-linked employee and an employee without a user account. Confirm how identity changes and departures affect access without deleting required employment history. Avoid assuming that creating an employee automatically establishes the right permissions. Keep HR ownership of personnel data and IT ownership of access provisioning coordinated through a clear workflow.",
+    "odoo-employees-hr-hub"
+  ],
+  [
+    "Attendance",
+    "How should a shared attendance kiosk protect individual employee records?",
+    "We plan to place a check-in device at the entrance. What should we validate before staff use it?",
+    "Review how the kiosk identifies a person, which actions it permits and what information remains visible after a check-in. Use the authentication and device controls supported by the chosen setup. Test an invalid identifier, repeated use and the device being left unattended. Keep correction and dispute handling separate from ordinary clocking. Limit access to private HR screens from the shared device. Train staff on the approved identification method and assign someone to maintain the kiosk without exposing unnecessary employee details.",
+    "odoo-attendances"
+  ],
+  [
+    "Time Off",
+    "Why might a leave request consume a different amount from the calendar span?",
+    "An employee requests dates spanning a weekend and questions the deducted balance. What should HR compare?",
+    "Check the applicable leave type, employee working schedule, relevant holidays and the unit used for requests and balances. Write down the expected treatment under the approved policy before changing configuration. Test a working-day request, a request across a non-working day and a partial-day case where supported. Compare the result in the employee's own time zone when necessary. Keep policy entitlement and the software's counting method distinguishable so a configuration change does not silently redefine an employment agreement.",
+    "odoo-time-off"
+  ],
+  [
+    "Appraisals",
+    "How should an appraisal goal be written so progress can be reviewed fairly?",
+    "Managers want measurable goals but are creating vague statements such as improve performance. What should a useful goal contain?",
+    "Describe the expected outcome, relevant evidence, review period and responsibilities within the employee's control. Agree how progress will be discussed and which dependencies can affect delivery. Keep goals understandable to both employee and reviewer instead of relying on a numerical score without context. Review the proposed set together before the period begins. Record any later approved change with its effective date. A useful appraisal goal supports a reasoned conversation about results and development rather than creating a target that only one party understands.",
+    "odoo-appraisals"
+  ],
+  [
+    "Expenses",
+    "How should an employee expense show who actually paid the cost?",
+    "Some costs are paid personally and others use a company card. How can we prevent an incorrect reimbursement route?",
+    "Capture the payer and supporting receipt using the approved expense process. Review the claim against company-card records or prior submissions before approving reimbursement. Keep approval, accounting and payment outcomes distinguishable. Test a personally paid expense and a company-paid expense with the finance owner, including how each is settled. Avoid reimbursing an employee solely because a receipt was attached to their record. The evidence should explain who incurred the cost, who paid it and which single route should settle the claim.",
+    "odoo-expense-duplicate-receipt-review"
+  ],
+  [
+    "Expenses",
+    "What should a manager check before approving a travel expense report?",
+    "Managers receive several receipts in one report. Which checks should be consistent across the team?",
+    "Confirm the business purpose, policy eligibility, dates, supporting evidence and approval authority. Review any missing receipts or unusual amounts through the agreed exception process rather than inventing a rule during approval. Check whether another report or a company-card payment already covers the same cost. Keep the review focused on the manager's responsibility while leaving accounting treatment to the authorised finance process. Record a clear reason when returning the report so the employee knows exactly what information needs correction.",
+    "odoo-expenses"
+  ],
+  [
+    "Employee Records",
+    "How should an HRMS record a change of manager without losing historical context?",
+    "An employee is moving to another reporting line. Which dependencies should we review?",
+    "Record the approved effective date and confirm the new reporting relationship. Review leave approvals, appraisal responsibilities, onboarding actions and any other workflow using the manager field. Decide what should happen to approvals already in progress instead of assuming they all transfer safely. Keep historical review decisions attributable to the people who made them. Test the change with a pending request and with the employee's self-service view. The current organisation structure should become accurate without rewriting the meaning of earlier employment records.",
+    "odoo-employees-hr-hub"
+  ],
+  [
+    "Onboarding",
+    "What should a new employee see in an HRMS self-service portal?",
+    "We want employees to find useful information without exposing other people's private records. What should the first release include?",
+    "Prioritise the employee's own approved information, relevant policies and the requests they are expected to manage. Make the status of submitted requests and the next responsible person easy to understand. Separate private HR or payroll fields from ordinary directory information. Test with two different employees and direct record links, not only the main portal menu. Include a route to report an incorrect personal detail. A small, accurate self-service experience is more useful than broad access that requires staff to guess which records they should open.",
+    "odoo-employees-hr-hub"
+  ],
+  [
+    "Attendance",
+    "How should HRMS handle a shift that crosses midnight?",
+    "An employee starts late at night and finishes the following morning. How should we validate the recorded hours?",
+    "Identify the employee's actual working schedule and the time zone of each source before interpreting the dates. Test a complete overnight shift and a shift with a missing punch. Check which operational day and payroll period the organisation's approved rules use, especially near a period boundary. Avoid splitting or moving timestamps merely to make a daily report look familiar. The attendance history should preserve when work actually occurred while the reporting and payroll processes apply the agreed classification consistently.",
+    "odoo-attendances"
+  ],
+  [
+    "Time Off",
+    "How should an HRMS handle a leave request when the normal approver is absent?",
+    "A manager is unavailable and employees need timely decisions. What should the approval design include?",
+    "Define an authorised substitute and the circumstances in which they may act. Check the supported delegation or routing mechanism in the installed system rather than simply giving every manager wider access. Test a new request, one already pending and a return to normal responsibility. Keep the decision and approver visible in the history. Explain the fallback to employees so they know where to seek help. Delegation should maintain accountability and appropriate visibility of absence details, not create an unmonitored approval shortcut.",
+    "odoo-time-off"
+  ],
+  [
+    "Recruitment",
+    "What should interview feedback capture before an applicant advances?",
+    "Interview notes vary widely and sometimes contain only a recommendation. How can the hiring team improve the evidence?",
+    "Agree role-related evaluation criteria and ask interviewers to record observations that support their assessment. Separate evidence, open questions and the proposed hiring decision. Keep access to candidate feedback limited to the authorised recruitment team. Define who resolves conflicting assessments and what is required before the next stage. Test the process with an applicant whose feedback is incomplete. A recorded decision should be explainable using relevant hiring evidence, without relying on personal characteristics unrelated to the role.",
+    "odoo-recruitment"
+  ],
+  [
+    "Payroll",
+    "How should HR prepare a contract renewal that affects the next payroll period?",
+    "A contract is renewed near the payroll cutoff. What should be reviewed before the next run?",
+    "Confirm the signed and approved effective dates, working arrangement and compensation instructions with the responsible owners. Review how the renewal is represented in the records driving work entries and pay. Identify any gap, overlap or pending decision before processing the affected period. Keep the original history and the renewal evidence accessible to authorised staff. Test the boundary date using an approved expectation. A signed document and an updated payroll dependency are separate checks, and both need to be reconciled before the result is accepted.",
+    "odoo-employee-contract-renewal-payroll"
+  ],
+  [
+    "Appraisals",
+    "How should an appraisal record a goal changed halfway through the review period?",
+    "Business priorities changed after goals were agreed. How can the review remain understandable?",
+    "Record the previous expectation, revised outcome, reason for the change and the date it became effective. Have the employee and authorised reviewer acknowledge the revision through the approved process. Distinguish work assessed under the earlier goal from work expected afterwards. Avoid replacing the original text without a trace when it explains past effort or decisions. At the appraisal, review results against the expectations that actually applied during each period. This supports a fairer discussion than treating the latest version as though it had been agreed from the start.",
+    "odoo-appraisal-goal-change-control"
+  ],
+  [
+    "Time Off",
+    "What should we check before changing a leave accrual plan?",
+    "HR wants to revise an accrual rule. How should we assess the effect on existing employees?",
+    "Establish the approved policy change, affected employees and effective date before editing configuration. Compare expected balances before and after the change using representative service dates and working arrangements. Review carryover, existing allocations and any payroll dependency with the authorised owners. Keep evidence of the earlier rule and the approved transition. If the software's behaviour does not match the policy, resolve that gap explicitly. A configuration value should implement an agreed entitlement decision, not become the unexplained source of a new one.",
+    "odoo-time-off-accrual-plan-changes"
+  ],
+  [
+    "Attendance",
+    "How should overtime requests be kept distinct from recorded attendance?",
+    "An employee stayed late, but the manager has not approved overtime. What should the records distinguish?",
+    "Preserve the actual attendance evidence and record the approval decision separately under the organisation's policy. Establish which periods count as scheduled work, additional time and approved payable or compensatory time in the implemented process. Review the appropriate professional and policy requirements before applying payroll treatment. Test a late checkout that is approved and another that is not. Editing the attendance timestamp to represent the approval outcome can destroy evidence of when the person was present and make later reconciliation more difficult.",
+    "odoo-attendance-correction-approval"
+  ],
+  [
+    "Employee Records",
+    "How should we validate an employee import before giving managers access?",
+    "We have imported a personnel spreadsheet. What should be checked beyond the record count?",
+    "Reconcile employee identifiers, company, department, manager and active employment status against the approved source. Check duplicates, missing relationships and the separation of public directory fields from private HR data. Have an authorised owner review representative complete records, including employees in different departments. Test manager and employee access using separate accounts before enabling broad self-service. Keep the approved mapping and correction log. The count establishes how many rows arrived; it does not prove that reporting lines, confidentiality and downstream workflows are correct.",
+    "odoo-employees-hr-hub"
+  ],
+  [
+    "Recruitment",
+    "How should recruitment handle an applicant who withdraws after accepting an offer?",
+    "An accepted offer does not result in a start date. What should be reviewed in the connected workflows?",
+    "Record the withdrawal and its effective timing in the application history. Review any employee record, onboarding task, access request or equipment reservation already created from the hiring process. Assign owners to cancel or amend those actions without erasing the legitimate earlier decisions. Keep candidate communication accurate and restricted to the people who need it. Test the handover between recruitment and onboarding with this exception so an offer status alone does not leave unused accounts or unfinished new-starter work behind.",
+    "odoo-recruitment"
+  ],
+  [
+    "Payroll",
+    "How should attendance corrections after payroll cutoff be reviewed?",
+    "An attendance error is discovered after the period has been processed. What is the correct governance approach?",
+    "Identify which source record is wrong and which payroll or accounting outputs have already used it. Have the authorised HR and payroll owners agree the correction route under their approved process. Preserve the original evidence, approval and the period in which any adjustment is applied. Reconcile the affected employee's records after the change. Avoid rerunning or editing processed results simply because a screen allows it. The objective is an explainable correction across the source and downstream records, with the responsible decision-makers involved.",
+    "odoo-attendance-correction-approval"
+  ],
+  [
+    "Expenses",
+    "How can finance investigate two expense claims that use the same receipt?",
+    "A receipt appears in more than one employee report. How should the team determine whether it is a duplicate?",
+    "Compare the supplier, date, amount, payer and underlying business purpose. Check whether the claims are duplicates, an approved split of one cost or separate costs supported by similar-looking evidence. Review company-card and reimbursement history before making a payment decision. Ask the claim owners for clarification through the agreed process and document the outcome. A matching image is a useful signal, but the financial decision should be supported by the transaction context. Keep one clear settlement route for any single reimbursable cost.",
+    "odoo-expense-duplicate-receipt-review"
+  ],
+  [
+    "Onboarding",
+    "How should HRMS track equipment issued to a new employee?",
+    "Laptops and other assets are handed over by different teams. What should the employee record or checklist connect?",
+    "Identify the equipment, issuing owner, issue date and employee acknowledgement required by the organisation. Keep the asset record connected to the onboarding action so the checklist does not merely say equipment completed without evidence. Define how replacements, returns and responsibility changes are recorded. Give employees and managers only the visibility appropriate to their roles. Test an initial issue and a later exchange. The record should help the business establish which item is currently assigned and what still needs to be returned or reviewed.",
+    "odoo-employees-hr-hub"
+  ],
+  [
+    "Time Off",
+    "How should managers review overlapping leave requests without exposing private reasons?",
+    "Several team members request the same dates. What information is needed for a staffing decision?",
+    "Show the authorised approver the coverage impact, requested period and policy information needed to make the decision. Limit visibility of private supporting details to the roles entitled to review them. Use a consistent approval policy and record the reason for any declined or amended request. Distinguish a staffing discussion from a decision on legal or contractual entitlement, which needs the appropriate advice. Test the manager's calendar and employee views separately so planning visibility does not unintentionally disclose sensitive absence information.",
+    "odoo-time-off"
+  ],
+  [
+    "Appraisals",
+    "How should a manager change be handled during an open appraisal cycle?",
+    "An employee's reporting manager changes before the review is complete. How can we preserve a fair assessment?",
+    "Confirm who is responsible for the final review and which input is needed from the previous manager. Preserve the goals, feedback and decisions recorded during the earlier reporting period. Review access to private appraisal material when responsibility changes. Give the employee a clear explanation of the review plan and timeline. Test the reassignment with an appraisal already in progress, including any pending actions. The new reporting line should support continuity of assessment rather than replacing the earlier evidence with an incomplete view of the employee's work.",
+    "odoo-appraisals"
+  ]
+]

@@ -1,0 +1,212 @@
+[
+  [
+    "Lead Qualification",
+    "What information should qualify a website enquiry before it becomes an active CRM opportunity?",
+    "Our website produces many enquiries, but the sales pipeline is filling with records that are not ready for a deal review. How should we define qualification?",
+    "Agree the evidence needed to identify a genuine buying conversation: the customer's problem, relevant service, contact person and a meaningful next step are useful starting points. Keep unverified enquiries distinguishable from opportunities the team is actively pursuing. Decide who checks incomplete records and how long they remain in intake. Test the boundary with a support request, a supplier approach and a real prospect. Qualification should reflect the business's sales process rather than a record moving stages merely because a form was submitted.",
+    "lead-generation-and-lead-mining-in-odoo-crm"
+  ],
+  [
+    "Pipeline Stages",
+    "How should CRM stages represent customer progress instead of a salesperson's task list?",
+    "Our pipeline includes stages called email sent and call completed. What would make it more useful for management?",
+    "Choose stages that describe evidence of a changed buying position, such as a qualified requirement, an agreed proposal review or a commercial decision. Keep individual calls and emails as dated activities linked to the opportunity. Write a short entry and exit condition for each stage. Ask two salespeople to classify the same set of deals and discuss differences. The pipeline becomes easier to interpret when a stage says what has changed in the customer's process, while activities explain the work needed next.",
+    "odoo-crm-managing-your-pipeline"
+  ],
+  [
+    "Sales Activities",
+    "How can a salesperson avoid closing an activity without planning the next customer action?",
+    "Calls are marked complete, but opportunities then sit untouched. What should the working routine include?",
+    "Capture the call outcome and decide whether the deal needs another dated action, a change of stage or a documented closure. Make the next action specific enough that another person could understand its purpose. Review active opportunities with no future activity separately from the overdue-activity list. Do not create empty reminders solely to satisfy a dashboard count. Use the team review to check whether the scheduled action follows the customer's situation and has an owner who can actually complete it.",
+    "activities-forecasting-and-reporting-in-odoo-crm"
+  ],
+  [
+    "Lead Ownership",
+    "How should a team hand over a prospect when the original salesperson changes role?",
+    "A salesperson is moving to another team. What should be transferred besides the opportunity owner field?",
+    "Review the customer's latest requirement, decision contacts, open quotations and promised follow-ups before assigning the new owner. Check ownership of existing activities separately because a changed opportunity owner does not by itself prove that every pending task moved. Record the handover and identify which customer commitments need immediate attention. Let the receiving salesperson confirm the plan. Include a case with several active activities in the acceptance check so the prospect does not receive conflicting calls or lose a promised response.",
+    "odoo-crm-lead-ownership-handover"
+  ],
+  [
+    "Duplicate Leads",
+    "How should we distinguish a duplicate enquiry from a second buying requirement at the same company?",
+    "The same company has several open CRM records. How can we decide whether they should be combined?",
+    "Compare the actual requirement, buying team, site and expected timing before merging anything. One company may have separate projects with different budgets and decisions. A repeat submission for the same requirement can be reviewed as a duplicate, while a distinct project should retain its own opportunity and activity history. Check which information the installed merge process keeps before using it. Record the reason for the decision so later reports can distinguish duplicate intake from genuine multiple opportunities.",
+    "odoo-crm-duplicate-opportunity-decisions"
+  ],
+  [
+    "Expected Revenue",
+    "What should expected revenue on a CRM opportunity represent?",
+    "Some representatives enter the full customer budget and others enter only the work we expect to supply. How should we standardise the figure?",
+    "Define the amount against your own potential commercial scope and document whether it excludes taxes, recurring periods or optional work. Keep the definition consistent with the reports that consume it. Review the figure when the scope changes and retain the reason for significant revisions. Use probability and expected close date as separate judgements rather than hiding uncertainty inside an arbitrary amount. Reconcile representative opportunities against their current proposals so management can understand what the pipeline total actually includes.",
+    "activities-forecasting-and-reporting-in-odoo-crm"
+  ],
+  [
+    "Close Dates",
+    "How should we choose an expected closing date for a long sales cycle?",
+    "Our team keeps moving close dates to the end of the month. What would make the forecast more credible?",
+    "Base the date on an identifiable customer decision or procurement milestone and record the evidence behind it. Distinguish an internal target from the customer's likely timing. Review changes when a dependency moves, such as budget approval or technical validation, instead of rolling every open deal forward by a fixed period. Use a separate view for opportunities with no confirmed decision date. In forecast reviews, discuss the next event that could change confidence as well as the number assigned to the month.",
+    "activities-forecasting-and-reporting-in-odoo-crm"
+  ],
+  [
+    "Activity Plans",
+    "How should a CRM activity plan be anchored around a customer meeting?",
+    "We want preparation and follow-up actions linked to a discovery meeting. What should the plan describe?",
+    "Use the meeting as the reference event and list the actions that must happen before and after it. Assign preparation, meeting ownership and the resulting proposal work to the right people. Check the intended dates when the reference meeting is rescheduled. Decide which actions depend on a real outcome and should not proceed merely because a time interval elapsed. Test one postponed meeting and one cancelled meeting so the plan supports the customer's schedule rather than leaving misleading or duplicate activities behind.",
+    "odoo-crm-activity-plan-deadlines"
+  ],
+  [
+    "Sales Teams",
+    "Should regional sales teams use completely different CRM pipelines?",
+    "Our regions sell similar services but want separate stage names. How should we assess whether that is necessary?",
+    "Compare the actual buying processes before separating the pipelines. Different ownership or reporting needs may be handled through team and territory fields while retaining common stage definitions. Use different pipelines when the business decisions genuinely differ, such as direct sales and channel partner deals. Agree how management will compare the results across teams. Walk through the same opportunity in each region and identify which evidence changes; terminology preferences alone are a weak reason to create incompatible sales processes.",
+    "odoo-crm-managing-your-pipeline"
+  ],
+  [
+    "CRM Adoption",
+    "How can we make CRM updates useful to representatives during their working day?",
+    "The team sees CRM as an administrative task completed at the end of the week. How can we improve adoption?",
+    "Build the daily view around the representative's next customer actions, overdue commitments and useful account context. Remove required fields that do not support a real decision at that point in the process. Use the same records during team reviews so maintaining them saves separate reporting effort. Train on complete customer scenarios rather than only explaining menus. Ask representatives where they still need a parallel spreadsheet and address the underlying gap before expecting consistent adoption.",
+    "getting-your-team-to-use-the-crm"
+  ],
+  [
+    "Contact Relationships",
+    "How should we record several decision-makers on one CRM opportunity?",
+    "A deal involves an operational manager, a purchasing contact and an executive sponsor. How can we keep their roles clear?",
+    "Identify the main communication contact and document the roles of the other people involved in the buying decision. Keep their company relationships and contact details accurate without creating duplicate company records for each individual. Link meeting notes and commitments to the relevant person where the implementation supports it. Review who is authorised to receive proposals or commercial information. The opportunity should explain the decision structure, so the team does not mistake the most responsive contact for the only person whose approval matters.",
+    "odoo-crm-managing-your-pipeline"
+  ],
+  [
+    "Lead Sources",
+    "How should we separate a lead's original source from the latest campaign interaction?",
+    "A prospect first arrived through a referral and later attended a campaign event. Which source should CRM report?",
+    "Retain the original acquisition source and capture subsequent campaign interactions as additional events or agreed attribution fields. Decide which question each report answers before choosing its measure. A first-source report and an influenced-pipeline report can both be useful without rewriting the same field repeatedly. Test a prospect with multiple interactions and confirm how conversions are counted. Keep the definitions visible to marketing and sales so the same deal is not presented as several independent new customers.",
+    "lead-generation-and-lead-mining-in-odoo-crm"
+  ],
+  [
+    "Lost Opportunities",
+    "When should an inactive CRM opportunity be marked lost rather than left open?",
+    "Some prospects have not replied for months. How should we decide whether they remain in the active pipeline?",
+    "Agree a review policy based on evidence and the expected sales cycle. Record recent contact attempts, the customer's known timing and whether a credible next step still exists. If there is no active buying process, use an appropriate lost or deferred outcome with an explanatory note. Keep the history available for later re-engagement. Do not force an unrealistic closure simply to improve an ageing report, but do not let an unqualified future possibility inflate the current forecast indefinitely either.",
+    "odoo-crm-lost-reasons-review"
+  ],
+  [
+    "Lost Reasons",
+    "How can lost-reason reporting distinguish price objections from an unsuitable solution?",
+    "Salespeople often select price for every unsuccessful deal. What should the review capture?",
+    "Define a small set of reasons with practical examples and ask for evidence behind the chosen category. Distinguish a verified commercial objection from missing capability, timing, lost contact or no approved project. Let representatives record uncertainty when the customer did not explain the decision. Review patterns with deal context rather than using the reason field to assign blame. A reliable report should help decide whether to change qualification, positioning or the offer, not encourage everyone to choose the least uncomfortable explanation.",
+    "odoo-crm-lost-reasons-review"
+  ],
+  [
+    "Lead Allocation",
+    "How should CRM route an enquiry when its territory is missing or ambiguous?",
+    "Our allocation rules use region, but some website enquiries contain no region. What fallback should we provide?",
+    "Create a triage owner or queue for unmatched territory values and give it a defined review interval. Standardise the region field used by forms and integrations before adding more routing conditions. Test missing values, misspellings and an address that overlaps two territories. Agree who resolves disputed ownership and how the customer is contacted while that happens. Monitor the fallback volume so poor intake data is corrected instead of silently accumulating outside the representatives' normal working lists.",
+    "lead-generation-and-lead-mining-in-odoo-crm"
+  ],
+  [
+    "Capacity Planning",
+    "How can a sales team allocate leads fairly when representatives have different workloads?",
+    "Equal counts do not reflect the complexity of each person's active deals. What should we consider in allocation?",
+    "Agree what workload means for your sales process before selecting a routing method. Consider active qualified opportunities, required follow-up effort, specialist skills and approved absence. Keep the rules understandable and record any manual override. Check which criteria the installed assignment mechanism supports and identify any additional workflow separately. Run a small set of enquiries against representatives with different workloads, then review response performance. Fair allocation should support timely customer handling rather than merely producing equal record counts.",
+    "odoo-crm-lead-ownership-handover"
+  ],
+  [
+    "Sales Follow-up",
+    "How should a representative respond when a prospect asks to be contacted next quarter?",
+    "We want to preserve the relationship without leaving the opportunity in this month's committed forecast. What should CRM show?",
+    "Record the customer's stated reason and timing, then separate the future follow-up from any current revenue commitment. Schedule an appropriate dated activity with an owner and retain the relevant conversation history. Use the stage or status agreed for deferred business rather than inventing a near-term close date. Confirm whether continued marketing contact is appropriate under the prospect's preferences. When the follow-up date arrives, requalify the requirement instead of assuming that the earlier budget and scope still apply.",
+    "odoo-crm-activity-plan-deadlines"
+  ],
+  [
+    "Quotations",
+    "Should sending a quotation automatically mean that a CRM deal is close to winning?",
+    "A proposal can be sent early in our process. How should we decide which stage it belongs in?",
+    "Use evidence of the customer's buying progress rather than the existence of a document alone. Clarify whether the quotation is a preliminary budget estimate, an agreed-scope proposal or a final commercial offer under review. Define the stage that matches each outcome and the next customer action required. Check that forecast probability reflects those definitions. Test an unsolicited estimate and a proposal requested after technical acceptance so the pipeline does not give both situations the same apparent confidence.",
+    "odoo-crm-managing-your-pipeline"
+  ],
+  [
+    "CRM Data Quality",
+    "Which CRM fields should become mandatory only after qualification?",
+    "We want reliable reporting without asking every new enquiry for information the salesperson does not yet know. How should we phase the fields?",
+    "Separate basic intake information from the evidence needed for later decisions. Require a reachable contact and routing details at entry, then define the qualification information needed before advancing a genuine deal. Introduce commercial fields when scope and timing can be discussed meaningfully. Review whether the installed workflow can enforce these checks at the right point. Test incomplete records and legitimate exceptions. A mandatory field should improve a decision, not force representatives to enter a placeholder that makes the report appear complete.",
+    "getting-your-team-to-use-the-crm"
+  ],
+  [
+    "Sales Reporting",
+    "How should a manager compare pipeline value across teams with different deal sizes?",
+    "One team handles many small deals and another handles fewer large projects. Which comparisons are useful?",
+    "Look at value, volume, stage distribution and sales-cycle duration together. Use consistent revenue definitions and reporting periods, then compare conversion within comparable deal groups. Review workload and the next decision milestones rather than ranking teams by a single total. Explain how a few large opportunities can affect the forecast. Reconcile selected deals back to the source records before presenting the dashboard. The comparison should identify delivery or sales actions, not imply that different business models are directly interchangeable.",
+    "activities-forecasting-and-reporting-in-odoo-crm"
+  ],
+  [
+    "CRM Permissions",
+    "How should a team leader see junior representatives' opportunities without broad company access?",
+    "A leader manages a small team and needs to coach its members. What should access testing cover?",
+    "Define the leader's intended record scope and permitted actions before assigning a role. Include opportunities, contacts, activities, quotations and reports that expose related information. Test with the actual leader account against their team, another team and direct record links. Check what changes when a representative transfers between teams. Keep sensitive commercial fields under the agreed policy. A manager menu is not sufficient evidence that the underlying visibility and editing rights match the business responsibility.",
+    "odoo-crm-lead-ownership-handover"
+  ],
+  [
+    "Customer Handover",
+    "What should sales pass to implementation when a CRM opportunity is won?",
+    "The delivery team often discovers missing promises after sales closes a deal. What should the handover contain?",
+    "Provide the accepted scope, commercial reference, customer contacts, assumptions and commitments that affected the sale. Identify open decisions and any work explicitly excluded. Link the accepted proposal or order rather than relying on a short won note. Name the receiving delivery owner and the point at which they accept the handover. Review a real deal together before making the checklist mandatory. Winning the opportunity should begin an accountable transition, with enough evidence for delivery to explain what was agreed.",
+    "odoo-crm-managing-your-pipeline"
+  ],
+  [
+    "Meeting Outcomes",
+    "How should a completed discovery meeting be recorded in CRM?",
+    "Meeting activities are marked done, but another salesperson cannot tell what was learned. What information should be captured?",
+    "Summarise the customer's problem, participants, confirmed requirements and unanswered questions. Record the decisions made and the next commitment with its owner and date. Keep detailed notes or documents linked where they are needed, and avoid including unnecessary personal information. Update the opportunity's stage only when the meeting produced the evidence required for that stage. The record should let a covering colleague continue the conversation without asking the customer to repeat a discovery session.",
+    "activities-forecasting-and-reporting-in-odoo-crm"
+  ],
+  [
+    "Campaign Handover",
+    "How should marketing pass event attendees to sales without treating every attendee as a qualified deal?",
+    "We import registrations after an event and want sales to follow up appropriately. What distinction should CRM retain?",
+    "Preserve the event source and the contact's expressed interest, then assign an intake or follow-up owner. Attendance is evidence of an interaction, not necessarily an active purchase requirement. Agree which responses qualify a record for the sales pipeline and how non-buying contacts should be maintained. Check contact preferences before outreach. Test duplicate registrations and an attendee who is already part of an open deal so the import enriches the relationship rather than creating conflicting opportunities.",
+    "lead-generation-and-lead-mining-in-odoo-crm"
+  ],
+  [
+    "Activity Deadlines",
+    "How should CRM distinguish an overdue reminder from a missed customer promise?",
+    "Our overdue list includes routine administrative tasks and important commitments. How can we prioritise it?",
+    "Give activity types and descriptions enough meaning to identify the business consequence of lateness. Record a customer-promised date explicitly when it differs from an internal preparation deadline. Review high-impact missed commitments first and assign a recovery action. Keep ordinary housekeeping visible without allowing it to obscure urgent customer work. Check the reference dates used by activity plans when a meeting moves. The list becomes more useful when a manager can see what the delay means, not only how many reminders are red.",
+    "odoo-crm-activity-plan-deadlines"
+  ],
+  [
+    "CRM Imports",
+    "How should we validate contact-to-opportunity links after importing a sales spreadsheet?",
+    "An import completed successfully, but we are unsure that each deal points to the right customer. What should we check?",
+    "Reconcile source identifiers to the imported contacts and opportunities, then review a representative set of complete relationships. Include companies with similar names, multiple contacts and separate branch addresses. Compare the assigned salesperson, stage and next activity as well as the customer link. Preserve the approved mapping file so corrections can be repeated safely. A successful import message confirms processing, while the relationship checks establish whether a representative can actually continue the intended sales conversation.",
+    "odoo-crm-duplicate-opportunity-decisions"
+  ],
+  [
+    "Probability",
+    "When should a CRM probability be reviewed manually?",
+    "The displayed chance of winning does not match what the sales team knows about a few deals. How should we handle the difference?",
+    "First establish how the probability is produced in the installed configuration and which inputs it uses. Review the specific customer evidence that supports a different assessment, such as a budget decision or procurement delay. If manual judgement is allowed, record the reason and keep the process consistent across the team. Compare predicted outcomes with actual results over time. Avoid adjusting probabilities solely to make a target total look right; the number should support a transparent forecast discussion.",
+    "activities-forecasting-and-reporting-in-odoo-crm"
+  ],
+  [
+    "Multiple Opportunities",
+    "How should CRM represent a customer buying different services at different times?",
+    "A customer has an immediate requirement and a separate project expected much later. Should they share one opportunity?",
+    "Use separate opportunities when the requirements have distinct scopes, decision dates or commercial outcomes. Link them to the same accurate customer record and make any dependency visible. Keep expected value and activities specific to each buying process. If one sale truly depends on the other, document that relationship for the forecast review. Avoid combining unrelated future work into the immediate deal merely to increase its value. The structure should let the team explain what is likely to happen and when.",
+    "odoo-crm-duplicate-opportunity-decisions"
+  ],
+  [
+    "CRM Cleanup",
+    "How can we clean an old pipeline without deleting useful customer history?",
+    "We have many outdated opportunities and need a reliable active view. What should the cleanup process preserve?",
+    "Review ownership, current buying evidence and the next action for each group of old records. Use an agreed lost or deferred decision where the opportunity is no longer active, and retain the reason and history. Investigate duplicates before merging them. Validate how archiving affects searches and reports in the installed system. Keep the customer record usable for future contact without treating every historical discussion as current revenue. A cleanup should improve the meaning of the active pipeline, not simply remove inconvenient records.",
+    "odoo-crm-lost-reasons-review"
+  ],
+  [
+    "Sales Reviews",
+    "What should a weekly CRM review ask about each high-value opportunity?",
+    "Our meetings repeat pipeline totals without producing actions. Which questions would make the review useful?",
+    "Ask what changed in the customer's decision process, what evidence supports the current stage and what event comes next. Review the owner, expected value, decision date and unresolved dependency together. Identify the help required from management and assign it a date. Keep the discussion focused on opportunities where a decision or intervention is needed. Finish by recording the agreed actions in CRM so next week's review can inspect outcomes rather than reconstructing the same conversation from memory.",
+    "activities-forecasting-and-reporting-in-odoo-crm"
+  ]
+]

@@ -1,0 +1,219 @@
+{
+  "activities-forecasting-and-reporting-in-odoo-crm": {
+    "title": "Activities, Forecasting and Reporting in Odoo CRM",
+    "url": "https://www.sajjalbajaj.in/blog/2026/08/20/activities-forecasting-and-reporting-in-odoo-crm/",
+    "published": "2026-08-20",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/sales/crm.html",
+    "checked": "2026-12-31"
+  },
+  "getting-your-team-to-use-the-crm": {
+    "title": "Getting Your Team to Actually Use the CRM",
+    "url": "https://www.sajjalbajaj.in/blog/2026/08/09/getting-your-team-to-use-the-crm/",
+    "published": "2026-08-09",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/sales/crm.html",
+    "checked": "2026-12-31"
+  },
+  "how-to-set-up-helpdesk-odoo": {
+    "title": "How to Set Up a Helpdesk in Odoo",
+    "url": "https://www.sajjalbajaj.in/blog/2026/09/28/how-to-set-up-helpdesk-odoo/",
+    "published": "2026-09-28",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/services/helpdesk/overview/receiving_tickets.html",
+    "checked": "2026-12-31"
+  },
+  "lead-generation-and-lead-mining-in-odoo-crm": {
+    "title": "Lead Generation and Lead Mining in Odoo CRM",
+    "url": "https://www.sajjalbajaj.in/blog/2026/08/20/lead-generation-and-lead-mining-in-odoo-crm/",
+    "published": "2026-08-20",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/sales/crm.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-20-biotime-attendance-integration": {
+    "title": "Odoo 20 BioTime Attendance Integration: Ownership and Validation",
+    "url": "https://www.sajjalbajaj.in/blog/2026/12/01/odoo-20-biotime-attendance-integration/",
+    "published": "2026-12-01",
+    "documentation": "https://www.odoo.com/documentation/20.0/applications/hr/attendances/biotime_integration.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-appraisal-goal-change-control": {
+    "title": "Odoo Appraisal Goals: Keep Mid Cycle Changes Explainable",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/26/odoo-appraisal-goal-change-control/",
+    "published": "2026-11-26",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/hr/appraisals.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-appraisals": {
+    "title": "Appraisals in Odoo: Structured Performance Reviews",
+    "url": "https://www.sajjalbajaj.in/blog/2026/08/29/odoo-appraisals/",
+    "published": "2026-08-29",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/hr/appraisals.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-attendance-correction-approval": {
+    "title": "Odoo Attendance Corrections: Review the Evidence Before Payroll",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/25/odoo-attendance-correction-approval/",
+    "published": "2026-11-25",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/hr/attendances/management.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-attendances": {
+    "title": "Attendances in Odoo: Tracking Work Time",
+    "url": "https://www.sajjalbajaj.in/blog/2026/08/29/odoo-attendances/",
+    "published": "2026-08-29",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/hr/attendances.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-crm-activity-plan-deadlines": {
+    "title": "Odoo CRM Activity Plans: Choose Dates That Match the Work",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/14/odoo-crm-activity-plan-deadlines/",
+    "published": "2026-11-14",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/sales/crm/optimize/utilize_activities.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-crm-duplicate-opportunity-decisions": {
+    "title": "Odoo CRM Duplicates: Decide What Should Actually Be Merged",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/13/odoo-crm-duplicate-opportunity-decisions/",
+    "published": "2026-11-13",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/sales/crm/pipeline/merge_similar.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-crm-lead-ownership-handover": {
+    "title": "Odoo CRM: Transfer Lead Ownership Without Losing Follow Ups",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/13/odoo-crm-lead-ownership-handover/",
+    "published": "2026-11-13",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/sales/crm/optimize/utilize_activities.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-crm-lost-reasons-review": {
+    "title": "Odoo CRM Lost Reasons: Learn Without Distorting the Pipeline",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/13/odoo-crm-lost-reasons-review/",
+    "published": "2026-11-13",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/sales/crm/pipeline/lost_opportunities.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-crm-managing-your-pipeline": {
+    "title": "Odoo CRM: Managing Your Sales Pipeline",
+    "url": "https://www.sajjalbajaj.in/blog/2026/08/19/odoo-crm-managing-your-pipeline/",
+    "published": "2026-08-19",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/sales/crm.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-employee-contract-renewal-payroll": {
+    "title": "Odoo Employee Contracts: Review Renewals Before Payroll",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/26/odoo-employee-contract-renewal-payroll/",
+    "published": "2026-11-26",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/hr/payroll.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-employees-hr-hub": {
+    "title": "Odoo Employees: Your Central HR Hub",
+    "url": "https://www.sajjalbajaj.in/blog/2026/08/28/odoo-employees-hr-hub/",
+    "published": "2026-08-28",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/hr/employees.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-expense-duplicate-receipt-review": {
+    "title": "Odoo Expenses: Detect Duplicate Claims Before Reimbursement",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/25/odoo-expense-duplicate-receipt-review/",
+    "published": "2026-11-25",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/finance/expenses/log_expenses.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-expenses": {
+    "title": "Expenses in Odoo: Simple Expense Management",
+    "url": "https://www.sajjalbajaj.in/blog/2026/08/30/odoo-expenses/",
+    "published": "2026-08-30",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/finance/expenses.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-helpdesk": {
+    "title": "Helpdesk in Odoo: Support That Stays Organised",
+    "url": "https://www.sajjalbajaj.in/blog/2026/09/04/odoo-helpdesk/",
+    "published": "2026-09-04",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/services/helpdesk.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-helpdesk-mistakes": {
+    "title": "Common Mistakes in Odoo Helpdesk",
+    "url": "https://www.sajjalbajaj.in/blog/2026/09/20/odoo-helpdesk-mistakes/",
+    "published": "2026-09-20",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/services/helpdesk.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-helpdesk-priority-triage": {
+    "title": "Odoo Helpdesk Priority: Triage Impact Before Starting the Clock",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/17/odoo-helpdesk-priority-triage/",
+    "published": "2026-11-17",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/services/helpdesk/overview/sla.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-helpdesk-sla-waiting-time": {
+    "title": "Odoo Helpdesk SLA Clocks: Review Waiting Time and Calendars",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/18/odoo-helpdesk-sla-waiting-time/",
+    "published": "2026-11-18",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/services/helpdesk/overview/sla.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-helpdesk-ticket-closure-review": {
+    "title": "Odoo Helpdesk Closure: Keep Quiet Tickets from Hiding Work",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/18/odoo-helpdesk-ticket-closure-review/",
+    "published": "2026-11-18",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/services/helpdesk/advanced/close_tickets.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-helpdesk-warranty-return-repair": {
+    "title": "Odoo Helpdesk: Connect Warranty Claims, Returns and Repairs",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/02/odoo-helpdesk-warranty-return-repair/",
+    "published": "2026-11-02",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/services/helpdesk/advanced/after_sales.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-payroll-overview": {
+    "title": "Odoo Payroll: Work Entries, Payslips and Accounting in Odoo 20",
+    "url": "https://www.sajjalbajaj.in/blog/2026/08/29/odoo-payroll-overview/",
+    "published": "2026-08-29",
+    "documentation": "https://www.odoo.com/documentation/20.0/applications/hr/payroll/payslips.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-payroll-work-entry-conflicts": {
+    "title": "Odoo Payroll Work Entries: Resolve the Source Conflict",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/27/odoo-payroll-work-entry-conflicts/",
+    "published": "2026-11-27",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/hr/payroll/work_entries.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-recruitment": {
+    "title": "Recruitment in Odoo: From Job Post to Hire",
+    "url": "https://www.sajjalbajaj.in/blog/2026/08/28/odoo-recruitment/",
+    "published": "2026-08-28",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/hr/recruitment.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-recruitment-duplicate-candidate-records": {
+    "title": "Odoo Recruitment: Review Duplicate Candidate Records",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/26/odoo-recruitment-duplicate-candidate-records/",
+    "published": "2026-11-26",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/hr/recruitment/refuse_applicant.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-support-contract-sla": {
+    "title": "Odoo Support Contracts: Response, Resolution and Ownership",
+    "url": "https://www.sajjalbajaj.in/blog/2026/10/29/odoo-support-contract-sla/",
+    "published": "2026-10-29",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/services/helpdesk/overview/sla.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-time-off": {
+    "title": "Time Off in Odoo: Managing Leave Without the Spreadsheet",
+    "url": "https://www.sajjalbajaj.in/blog/2026/08/28/odoo-time-off/",
+    "published": "2026-08-28",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/hr/time_off.html",
+    "checked": "2026-12-31"
+  },
+  "odoo-time-off-accrual-plan-changes": {
+    "title": "Odoo Time Off Accruals: Control Plan Changes",
+    "url": "https://www.sajjalbajaj.in/blog/2026/11/25/odoo-time-off-accrual-plan-changes/",
+    "published": "2026-11-25",
+    "documentation": "https://www.odoo.com/documentation/19.0/applications/hr/time_off/accrual_plans.html",
+    "checked": "2026-12-31"
+  }
+}

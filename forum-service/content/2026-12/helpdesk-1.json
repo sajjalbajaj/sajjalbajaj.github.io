@@ -1,0 +1,212 @@
+[
+  [
+    "SLA",
+    "How should we validate Helpdesk deadlines after changing a support calendar?",
+    "Our team has revised its working hours. How should we check the effect on new tickets and requests that are already open?",
+    "Keep the previous calendar and the approved effective date available before applying the change. Agree how existing customer commitments should be treated, then inspect the installed system rather than assuming every open deadline recalculates in the desired way. Compare a new ticket with an existing ticket using known arrival times, priorities and target events. Include a case spanning the calendar transition. Record any approved exception explicitly so historical service performance is not silently judged against hours that did not apply when the promise was made.",
+    "odoo-helpdesk-sla-waiting-time"
+  ],
+  [
+    "Ticket Assignment",
+    "How can a small support team prevent new tickets from remaining unassigned?",
+    "We receive requests through email, but some reach the queue without an owner. What should the allocation design include?",
+    "Create a named fallback queue as well as the normal assignment rules. List the conditions that select a team and agent, including missing categories and unmatched customer data. Check assignment eligibility using a controlled set of incoming tickets. Give a supervisor responsibility for reviewing any ticket that still has no owner after the intake step. A dashboard count is useful only when someone has a defined action and review interval. Include the fallback owner in the support operating procedure.",
+    "how-to-set-up-helpdesk-odoo"
+  ],
+  [
+    "Priority",
+    "Should every complaint from an important customer receive the highest Helpdesk priority?",
+    "A key customer requests urgent treatment for every issue. How can we protect the service relationship while keeping priorities meaningful?",
+    "Assess operational impact, urgency and any available workaround separately from the customer's commercial importance. Record what the customer cannot do, how many users are affected and when the impact becomes serious. A named account can have a different contractual response target without making every ticket a critical incident. Agree examples with account management and support before changing the priority rules. Let a supervisor override the assessment with a reason, then review those exceptions to keep the categories useful.",
+    "odoo-helpdesk-priority-triage"
+  ],
+  [
+    "SLA",
+    "How should a ticket waiting for a customer screenshot be handled?",
+    "An agent needs evidence from the customer before continuing. What should stay visible while the ticket is waiting?",
+    "State the exact information requested and assign the next follow-up date to a named agent. Decide under the support agreement whether this waiting period affects the service clock, then test the configured stage against that decision. Keep the ticket distinguishable from a resolved case. If the screenshot arrives through another channel, add it to the same conversation and resume the agreed work. Review ageing waiting tickets regularly so an excluded clock does not also become an excluded responsibility.",
+    "odoo-helpdesk-sla-waiting-time"
+  ],
+  [
+    "Ticket Stages",
+    "What is the difference between a resolved ticket and a closed ticket?",
+    "Our team uses both terms, but agents disagree about when each status should apply. What should the definitions say?",
+    "Use resolved for the point at which the proposed remedy meets your support criteria, and define whether closure needs customer confirmation or an agreed review period. Document which actions remain possible in each state, including reopening and invoicing checks. Do not use the two labels interchangeably in reporting if they represent different business events. Walk through a confirmed fix, a disputed fix and an unresponsive customer with the team. Publish the decision as a short operating rule rather than leaving every agent to interpret it.",
+    "odoo-helpdesk-ticket-closure-review"
+  ],
+  [
+    "Email Channels",
+    "How can we check that a support address sends tickets to the right Helpdesk team?",
+    "We are introducing separate billing and technical support addresses. How should we validate their routing?",
+    "Send a distinct external message to each address and record the expected team, ticket title and customer association. Check forwarding and mail-provider routing alongside the team's alias configuration. Then reply from the ticket and return a customer response to confirm that the conversation stays together. Include an attachment and a message sent to both addresses. Agree how cross-team requests should be transferred, and keep an administrator responsible for future mailbox or domain changes.",
+    "how-to-set-up-helpdesk-odoo"
+  ],
+  [
+    "Customer Acknowledgement",
+    "What should a useful Helpdesk acknowledgement email contain?",
+    "Customers want confirmation that their request was received. What should we include without making a promise the team cannot meet?",
+    "Include the ticket reference, a concise description of the support channel and a safe way to add further information. State the applicable coverage window or the next communication step using wording approved by the service owner. An acknowledgement should not claim that an agent has already investigated the problem. Test the message with missing contact details, a long subject and a reply from the customer. Check that internal notes, private attachments and unrelated contacts are not exposed in the acknowledgement.",
+    "odoo-helpdesk"
+  ],
+  [
+    "Ticket Assignment",
+    "How should support ownership change when an agent is on approved leave?",
+    "An agent has upcoming leave, and their open tickets still need attention. What should we prepare?",
+    "Review both incoming assignment and the agent's existing backlog. Identify active incidents, customer commitments and tickets with imminent next actions. Assign a covering agent or team explicitly and record the handover summary for each sensitive case. Confirm which availability signals the installed Helpdesk configuration actually uses; a planned absence and the end of a daily shift are different conditions. Test one new ticket during the absence and inspect an existing ticket after reassignment. Leave the customer with a clear contact.",
+    "odoo-helpdesk-mistakes"
+  ],
+  [
+    "Escalations",
+    "How should we distinguish an escalation reminder from a ticket reassignment?",
+    "A supervisor receives an escalation email but the ticket remains with the original agent. Is that necessarily a failure?",
+    "Define the intended outcome of each escalation level first. A notification can request attention while retaining the current owner; reassignment changes responsibility and needs an explicit rule. Record the trigger, recipient, deadline and expected ticket changes for each level. Test those outcomes separately so receiving an email is not treated as proof that ownership changed. If an escalation requires a supervisor to accept the work, define the fallback while acceptance is pending. Keep the escalation history visible in the ticket.",
+    "odoo-support-contract-sla"
+  ],
+  [
+    "SLA",
+    "How can we test first-response and resolution targets independently?",
+    "We need one target for contacting the customer and another for completing the work. How should we validate both?",
+    "Write down the business event that satisfies each target. An acknowledgement, an agent's meaningful response and a completed resolution should not be assumed to be the same event. Build a timed ticket journey with a response inside the first target and a later resolution. Check which stage or recorded action satisfies each configured policy. Include a second journey where the response target is missed but resolution succeeds. The reports should allow the service owner to see both outcomes without inferring one from the other.",
+    "odoo-support-contract-sla"
+  ],
+  [
+    "Ticket Categories",
+    "How many support categories should we introduce at the beginning?",
+    "We have a long list of issue types, and customers struggle to choose one. How should we simplify the intake?",
+    "Start with categories that change routing, reporting or required information. Group rarely used distinctions until there is a practical reason to separate them. Use customer language on the public form and allow agents to refine the classification after triage. Review a sample of recent requests to see whether different agents choose the same category. Provide an uncategorised route with a review owner. Add detail only when the team can explain the decision it supports and maintain the categories consistently.",
+    "how-to-set-up-helpdesk-odoo"
+  ],
+  [
+    "Ticket Tags",
+    "Should ticket categories and tags serve the same purpose?",
+    "Our agents duplicate the category in several tags. How can we keep classification useful?",
+    "Give the category a primary purpose, such as selecting a support workflow, and use tags for additional searchable characteristics. A ticket might have one service category and tags for a particular product, integration or recurring symptom. Agree a controlled naming list so spelling variants do not fragment reports. Check whether any SLA or routing rules depend on tags before merging or deleting them. Review unused labels periodically and retain only distinctions that help agents find or act on the work.",
+    "odoo-helpdesk"
+  ],
+  [
+    "Knowledge Base",
+    "When should a resolved support case become a knowledge article?",
+    "Our team repeatedly explains the same solution. How do we decide what belongs in a customer-facing guide?",
+    "Choose a case with a repeatable symptom, a verified resolution and a clear audience. Remove customer identifiers and details that reveal private configuration. Explain the prerequisites, steps, expected result and conditions that need further support. Have another agent follow the draft before publishing it. Keep an owner and review date for version-sensitive material. Link the article from relevant tickets, but still check that a customer's symptom matches the guide before assuming the same remedy will apply.",
+    "odoo-helpdesk-mistakes"
+  ],
+  [
+    "Response Templates",
+    "How can agents use saved responses without sending irrelevant instructions?",
+    "We want faster replies but need each message to match the customer's actual problem. What controls help?",
+    "Make a saved response a reviewed starting point. Use a title that explains the situation it applies to and mark the details an agent must confirm before sending. Keep prerequisites and version limits near the instructions. Test how placeholders behave when a contact or product field is empty. Assign an owner to retire outdated responses. During quality reviews, inspect whether the agent addressed the customer's latest information rather than measuring only how quickly a template was inserted.",
+    "odoo-helpdesk"
+  ],
+  [
+    "Macros",
+    "What should we confirm before recreating a support macro in Odoo?",
+    "A previous helpdesk tool applied several actions with one macro. How should we assess an equivalent workflow?",
+    "List the outcome of the macro action by action: updating fields, adding a note, assigning ownership and sending a message are separate requirements. Check which outcomes are supported by the installed Odoo edition and which need an additional module or custom workflow. Specify their order and what should happen if one fails. Use a controlled ticket to compare the complete before-and-after state. Keep any customer message subject to the intended review step instead of assuming every combined action is safe to send immediately.",
+    "how-to-set-up-helpdesk-odoo"
+  ],
+  [
+    "Portal Access",
+    "How should a customer see tickets for several branches of the same company?",
+    "A customer has multiple sites and wants central visibility. What should we decide before extending portal access?",
+    "Identify whether the requesting person is authorised to see one site's cases or the wider organisation's cases. Map the company, contact and site relationships before changing visibility. Use separate portal accounts to test allowed records, unrelated branches and attachments reached through direct links. Agree how access changes when a customer contact leaves. Avoid granting broad visibility solely because two contacts share a company name. Document the customer's authorised scope so support can maintain it as new branches are added.",
+    "odoo-helpdesk"
+  ],
+  [
+    "Internal Notes",
+    "How can we prevent an internal investigation note from becoming a customer reply?",
+    "Agents need to discuss troubleshooting privately while keeping the customer informed. What should the workflow make clear?",
+    "Make the distinction between an internal note and an outgoing message visible during training and daily use. Agree which information belongs in each, especially personal data, credentials and supplier discussions. Test the actual recipient behaviour and attachment visibility with a separate customer account. Include a check before using any bulk action that sends messages. Keep a short customer-facing progress update in the conversation when the investigation continues privately, so internal collaboration does not leave the customer without a next update.",
+    "odoo-helpdesk-mistakes"
+  ],
+  [
+    "Attachments",
+    "What information should customers remove from screenshots attached to support tickets?",
+    "We need screenshots for diagnosis but do not want unnecessary personal or secret information in the ticket. What should the form say?",
+    "Ask for the smallest screenshot that shows the symptom and relevant context. Tell customers to remove passwords, access tokens, payment details and unrelated personal records before upload. Offer a secure approved route when sensitive evidence is genuinely required. Define who can view and retain attachments, and test portal access to them separately from the ticket title. Agents should avoid copying sensitive images into public knowledge articles. Keep the request practical by naming the fields or screen area needed for the investigation.",
+    "odoo-helpdesk"
+  ],
+  [
+    "Duplicate Tickets",
+    "How should we handle two tickets about the same customer incident?",
+    "A customer submits the same issue through email and the portal. How do we avoid conflicting replies?",
+    "Compare the customer, affected system, symptom and incident time before deciding that the requests describe the same issue. Select a primary investigation record and preserve the useful evidence from the second conversation. Let the customer know which reference will be used for updates. Verify how the installed system handles merging or linking before applying it to live records. If the tickets represent different customer commitments, retain those relationships even when one technical investigation is shared.",
+    "odoo-helpdesk-mistakes"
+  ],
+  [
+    "Reopened Tickets",
+    "When should a customer reply reopen a resolved Helpdesk ticket?",
+    "A reply after resolution could be a thank-you message or a report that the fix failed. How should we define reopening?",
+    "Agree the situations that need work to resume and distinguish them from acknowledgement-only replies. Check the behaviour currently triggered by incoming messages before adding another rule. Keep the original resolution history and record why the case reopened. If the customer describes a separate issue, create or route a new case with a reference to the original conversation. Include late replies and out-of-office messages in testing so a reopened-ticket metric reflects renewed work rather than every message received after closure.",
+    "odoo-helpdesk-ticket-closure-review"
+  ],
+  [
+    "Warranty Support",
+    "What evidence should a warranty ticket capture before a replacement is approved?",
+    "A customer requests a replacement for faulty equipment. What should support establish before promising one?",
+    "Record the equipment identifier, purchase or delivery reference, reported fault and the relevant warranty terms. Capture the diagnostic result and identify who can authorise a replacement or a chargeable repair. Keep the return logistics, replacement dispatch and commercial adjustment traceable to the support case. A warranty claim is a request for review, not evidence that every proposed remedy is approved. Test a valid claim and a claim requiring further review, including what the agent tells the customer while a decision is pending.",
+    "odoo-helpdesk-warranty-return-repair"
+  ],
+  [
+    "Repair Handover",
+    "How should a support ticket hand over work to a repair team?",
+    "Support has diagnosed the issue and the workshop must continue. What information should travel with the handover?",
+    "Provide the equipment identity, symptom, diagnosis, checks already completed and the agreed scope of repair. State the customer's location, collection status and any approval still required. Name the receiving owner and the point at which responsibility is accepted. Keep the support ticket connected to the repair record so customer updates use the latest verified status. Include a case where parts are unavailable; the customer communication owner should remain clear even when the workshop cannot yet finish the repair.",
+    "odoo-helpdesk-warranty-return-repair"
+  ],
+  [
+    "Billable Support",
+    "How should agents separate billable and non-billable support time?",
+    "The same contract includes covered troubleshooting and chargeable enhancements. How can time entries remain understandable?",
+    "Agree the commercial boundary before the agent records time. Link work to the correct service agreement or approved order and capture a short description of the activity. Make approval of additional work visible before it is billed. Review time entries against the support scope rather than assuming that every hour on a ticket is chargeable. Test a case containing both covered investigation and an approved enhancement. The customer invoice should be reconcilable to approved work without exposing internal-only notes.",
+    "odoo-support-contract-sla"
+  ],
+  [
+    "Backlog Reporting",
+    "What should a daily Helpdesk backlog review focus on?",
+    "The queue has many open cases, and reviewing each one takes too long. Which groups deserve attention first?",
+    "Group the backlog by service risk and next action: unassigned cases, missed commitments, tickets without a dated next step and cases blocked by another team are useful starting views. Review the oldest items within each group and assign a concrete action. Keep customer waiting time distinguishable from active investigation time. Compare the open count with new arrivals and completed cases over the same period. A smaller queue is not automatically healthier if unresolved work has simply moved into a closed status.",
+    "odoo-helpdesk-ticket-closure-review"
+  ],
+  [
+    "Customer Satisfaction",
+    "How should we interpret a low support satisfaction score?",
+    "A customer gives a poor rating after a ticket is closed. What should the manager review before coaching the agent?",
+    "Read the customer feedback alongside the ticket chronology, promised updates and actual outcome. Separate dissatisfaction with the product, the commercial policy and the support interaction. Check whether the survey followed a meaningful resolution or an administrative closure. Speak with the agent using that evidence and record any process change or customer recovery action. Compare patterns across several relevant cases before making a performance judgement. A single score is a useful signal, but it does not explain the cause on its own.",
+    "odoo-helpdesk-mistakes"
+  ],
+  [
+    "Support Handover",
+    "How should we hand over an unresolved ticket between daily shifts?",
+    "Our support coverage changes teams during the day. How can the next agent continue without asking the customer to repeat everything?",
+    "Record the current impact, investigation summary, last customer update and the next promised action. Include links to the relevant logs or work records rather than copying a long unstructured history. Name the receiving agent or duty owner and confirm acceptance before the outgoing shift finishes. Identify any approval or supplier response that is still pending. Test the handover with a time-sensitive ticket and check whether the incoming person can explain the next step using the record alone.",
+    "odoo-support-contract-sla"
+  ],
+  [
+    "Support Contracts",
+    "How should support identify which service agreement applies to a new ticket?",
+    "A customer has several contracts with different coverage. What information should intake capture?",
+    "Identify the affected product, site and service being requested, then match them to the applicable agreement and effective dates. Agree who resolves ambiguous coverage and what service is provided while that review is pending. Make the selected agreement visible to the agent before a response promise or charge is made. Include a ticket raised near a renewal date in testing. Avoid relying only on the customer's company name when several teams, assets or support plans belong to that company.",
+    "odoo-support-contract-sla"
+  ],
+  [
+    "Notifications",
+    "How can we reduce repeated Helpdesk notifications without losing important updates?",
+    "Agents and supervisors receive too many messages about the same case. How should we review the notification rules?",
+    "List the events that send messages and the people who need to act on each. Compare ticket followers, assignment alerts, escalation reminders and any additional workflow rules. Remove overlapping messages only after identifying the unique action each message supports. Test reassignment and a customer reply to ensure the intended owner still receives an alert. Keep an exception route for critical incidents. Measure missed actions and unnecessary duplicates together so a quieter inbox does not become a less reliable support process.",
+    "odoo-helpdesk-mistakes"
+  ],
+  [
+    "Support Intake",
+    "Which fields should be mandatory on a customer support form?",
+    "A long form discourages customers, but short requests often lack enough information. What is a sensible balance?",
+    "Require the details needed to identify the requester, select the support route and understand the immediate problem. Offer contextual prompts for the affected product, expected result and error message. Request additional information conditionally when it changes the investigation, rather than making every field compulsory for every case. Let agents correct the classification after intake. Review incomplete tickets and form abandonment together before adding another mandatory field. Test the form on a mobile device and with a customer who does not know your internal terminology.",
+    "how-to-set-up-helpdesk-odoo"
+  ],
+  [
+    "Knowledge Base",
+    "How can we keep support articles accurate after an ERP upgrade?",
+    "Our knowledge articles contain screenshots and steps from an older release. What review process should we follow?",
+    "Identify the guides used most often and the workflows changed by the upgrade. Assign each article to someone who can execute its steps on the target environment. Update the stated version, prerequisites, screenshots and expected result where the behaviour changed. Keep a clear route for reporting an outdated article. If a guide has not yet been reviewed, avoid presenting it as verified for the new release. Link the review work to the upgrade acceptance plan so documentation is checked alongside the operational workflow.",
+    "odoo-helpdesk"
+  ]
+]

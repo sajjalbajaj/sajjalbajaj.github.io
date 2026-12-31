@@ -2,6 +2,15 @@
 (() => {
   'use strict';
   const taxonomy = [
+    ['hrms', 'HRMS', '\\bhrms\\b|human resources'],
+    ['employee-records', 'Employee Records', 'employee records|employee master|personnel'],
+    ['attendance', 'Attendance', 'attendance|check-in|check-out|clock-in|clock-out'],
+    ['time-off', 'Time Off', 'time off|leave|accrual|holiday'],
+    ['payroll', 'Payroll', 'payroll|payslip|salary|work entries|work-entry'],
+    ['recruitment', 'Recruitment', 'recruit|candidate|applicant|vacanc'],
+    ['appraisals', 'Appraisals', 'appraisal|performance review|performance goal'],
+    ['expenses', 'Expenses', 'expense|reimbursement|receipt claim'],
+    ['onboarding', 'Onboarding', 'onboarding|offboarding|new starter|leaver'],
     ['odoo-sh', 'Odoo.sh', 'odoo\\.sh'],
     ['licensing', 'Licensing', 'licen[cs]e|subscription'],
     ['deployment', 'Deployment', 'staging|rollback|go-live|production issue|odoo\\.sh deployment'],
@@ -40,8 +49,11 @@
         subject = subject.replace(/production/g, 'environment');
       }
       if (tag.slug === 'invoicing' && /licen[cs]e|subscription/.test(title)) subject = subject.replace(/invoice/g, 'document');
+      const primary = (tag.slug === 'hrms' && /^hrms\b/i.test(scope)) ||
+        (tag.slug === 'crm' && /^crm\b/i.test(scope)) ||
+        (tag.slug === 'helpdesk' && /^helpdesk\b/i.test(scope));
       return {...tag, order,
-        score: (new RegExp(tag.pattern, 'i').test(scope) ? 3 : 0) +
+        score: (primary ? 20 : 0) + (new RegExp(tag.pattern, 'i').test(scope) ? 3 : 0) +
                (new RegExp(tag.pattern, 'i').test(subject) ? 2 : 0)};
     })
       .filter(tag => tag.score > 0).sort((a,b) => b.score - a.score || a.order - b.order);
